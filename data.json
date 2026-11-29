@@ -1,156 +1,6 @@
 {
   "menus": [
     {
-      "date": "2026-11-23",
-      "dinner": {
-        "zh": "香菇蒸鸡腿肉、蒸蛋、炒大白菜、蒸土豆",
-        "en": "Steamed chicken with shiitake, steamed egg, napa cabbage & potatoes",
-        "ru": "Курица с шиитаке на пару, паровой омлет, пекинская капуста и картофель"
-      },
-      "baby": [
-        {
-          "zh": "苹果燕麦糊、酸奶",
-          "en": "Apple oatmeal & yogurt",
-          "ru": "Овсяная каша с яблоком и йогурт"
-        },
-        {
-          "zh": "牛肉胡萝卜软面",
-          "en": "Soft noodles with beef and carrot",
-          "ru": "Мягкая лапша с говядиной и морковью"
-        },
-        {
-          "zh": "香菇鸡腿肉碎、大白菜碎、土豆泥",
-          "en": "Minced chicken with shiitake, napa cabbage & mashed potatoes",
-          "ru": "Измельчённая курица с шиитаке, пекинская капуста и картофельное пюре"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-24",
-      "dinner": {
-        "zh": "火鸡肉末蒸蛋、清炒大白菜、蒸土豆",
-        "en": "Steamed egg with ground turkey, sautéed napa cabbage & potatoes",
-        "ru": "Паровой омлет с фаршем индейки, пекинская капуста и картофель"
-      },
-      "baby": [
-        {
-          "zh": "牛油果泥、软燕麦粥、酸奶",
-          "en": "Mashed avocado, soft oatmeal & yogurt",
-          "ru": "Пюре из авокадо, мягкая овсяная каша и йогурт"
-        },
-        {
-          "zh": "番茄牛肉软面",
-          "en": "Soft noodles with tomato and beef",
-          "ru": "Мягкая лапша с томатом и говядиной"
-        },
-        {
-          "zh": "火鸡肉末蒸蛋、大白菜碎、土豆泥",
-          "en": "Steamed egg with turkey, soft napa cabbage & mashed potatoes",
-          "ru": "Паровой омлет с индейкой, мягкая пекинская капуста и картофельное пюре"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-25",
-      "dinner": {
-        "zh": "番茄炒蛋、香菇豆腐、清炒大白菜、蒸紫薯",
-        "en": "Tomato scrambled eggs, shiitake tofu, sautéed napa cabbage & purple sweet potatoes",
-        "ru": "Яичница с томатами, тофу с шиитаке, пекинская капуста и фиолетовый батат"
-      },
-      "baby": [
-        {
-          "zh": "南瓜燕麦糊、蒸软梨、酸奶",
-          "en": "Pumpkin oatmeal, steamed pear & yogurt",
-          "ru": "Овсяная каша с тыквой, груша на пару и йогурт"
-        },
-        {
-          "zh": "牛肉西葫芦软面",
-          "en": "Soft noodles with beef and zucchini",
-          "ru": "Мягкая лапша с говядиной и кабачком"
-        },
-        {
-          "zh": "番茄蒸蛋、豆腐西兰花碎、紫薯泥",
-          "en": "Steamed egg with tomato, tofu and broccoli & purple sweet potato mash",
-          "ru": "Паровой омлет с томатом, тофу с брокколи и пюре из фиолетового батата"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-26",
-      "dinner": {
-        "zh": "感恩节去 Mama 家吃饭 · 准备烤鸭",
-        "en": "Thanksgiving dinner at Mama’s · bring roast duck",
-        "ru": "День благодарения у бабушки · запечённая утка"
-      },
-      "baby": [
-        {
-          "zh": "香蕉燕麦糊、酸奶",
-          "en": "Banana oatmeal & yogurt",
-          "ru": "Овсяная каша с бананом и йогурт"
-        },
-        {
-          "zh": "鸡腿肉西兰花软面",
-          "en": "Soft noodles with chicken and broccoli",
-          "ru": "Мягкая лапша с курицей и брокколи"
-        },
-        {
-          "zh": "去 Mama 家吃",
-          "en": "Dinner at Mama’s",
-          "ru": "Ужин у бабушки"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-27",
-      "dinner": {
-        "zh": "Mama’s food",
-        "en": "Mama’s food",
-        "ru": "Еда от бабушки"
-      },
-      "baby": [
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        }
-      ]
-    },
-    {
-      "date": "2026-11-28",
-      "dinner": {
-        "zh": "Mama’s food",
-        "en": "Mama’s food",
-        "ru": "Еда от бабушки"
-      },
-      "baby": [
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        }
-      ]
-    },
-    {
       "date": "2026-11-29",
       "dinner": {
         "zh": "烤猪肋排、清炒大白菜、蒸红薯",
@@ -172,6 +22,181 @@
           "zh": "火鸡肉末胡萝卜碎、红薯泥",
           "en": "Minced turkey with carrot & sweet potato mash",
           "ru": "Фарш индейки с морковью и пюре из батата"
+        }
+      ]
+    },
+    {
+      "date": "2026-11-30",
+      "dinner": {
+        "zh": "姜葱蒸鸡腿、清炒彩虹胡萝卜、蒸土豆",
+        "en": "Ginger-scallion chicken, rainbow carrots & potatoes",
+        "ru": "Курица с имбирём, морковь и картофель"
+      },
+      "baby": [
+        {
+          "zh": "苹果燕麦糊、酸奶",
+          "en": "Apple oatmeal & yogurt",
+          "ru": "Овсяная каша с яблоком и йогурт"
+        },
+        {
+          "zh": "牛肉胡萝卜软面",
+          "en": "Soft noodles with beef and carrot",
+          "ru": "Мягкая лапша с говядиной и морковью"
+        },
+        {
+          "zh": "鸡腿肉胡萝卜碎、土豆泥",
+          "en": "Minced chicken with carrots & mashed potatoes",
+          "ru": "Рубленая курица, морковь и картофельное пюре"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-01",
+      "dinner": {
+        "zh": "番茄火鸡肉饼、清炒西兰花、蒸红薯",
+        "en": "Tomato turkey patties, broccoli & sweet potatoes",
+        "ru": "Котлеты из индейки с томатами, брокколи и батат"
+      },
+      "baby": [
+        {
+          "zh": "香蕉燕麦糊、酸奶",
+          "en": "Banana oatmeal & yogurt",
+          "ru": "Овсяная каша с бананом и йогурт"
+        },
+        {
+          "zh": "鸡腿肉西兰花软面",
+          "en": "Soft noodles with chicken and broccoli",
+          "ru": "Мягкая лапша с курицей и брокколи"
+        },
+        {
+          "zh": "番茄火鸡肉碎、西兰花碎、红薯泥",
+          "en": "Minced turkey with tomato, broccoli & sweet potato",
+          "ru": "Рубленая индейка с томатом, брокколи и бататом"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-02",
+      "dinner": {
+        "zh": "番茄炖牛肉、清炒大白菜、蒸土豆",
+        "en": "Tomato beef stew, napa cabbage & potatoes",
+        "ru": "Говядина с томатами, пекинская капуста и картофель"
+      },
+      "baby": [
+        {
+          "zh": "苹果燕麦糊、酸奶",
+          "en": "Apple oatmeal & yogurt",
+          "ru": "Овсяная каша с яблоком и йогурт"
+        },
+        {
+          "zh": "鸡腿肉胡萝卜软面",
+          "en": "Soft noodles with chicken and carrot",
+          "ru": "Мягкая лапша с курицей и морковью"
+        },
+        {
+          "zh": "番茄牛肉碎、大白菜碎、土豆泥",
+          "en": "Minced beef with tomato, napa cabbage & potatoes",
+          "ru": "Рубленая говядина, пекинская капуста и картофель"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-03",
+      "dinner": {
+        "zh": "葱姜烤鸡翅、清炒西葫芦、蒸红薯",
+        "en": "Ginger-scallion wings, zucchini & sweet potatoes",
+        "ru": "Крылышки с имбирём, кабачки и батат"
+      },
+      "baby": [
+        {
+          "zh": "牛油果泥、软燕麦粥、酸奶",
+          "en": "Mashed avocado, soft oatmeal & yogurt",
+          "ru": "Пюре из авокадо, мягкая овсяная каша и йогурт"
+        },
+        {
+          "zh": "牛肉胡萝卜软面",
+          "en": "Soft noodles with beef and carrot",
+          "ru": "Мягкая лапша с говядиной и морковью"
+        },
+        {
+          "zh": "去骨鸡腿肉西葫芦碎、红薯泥",
+          "en": "Minced chicken with zucchini & sweet potato",
+          "ru": "Курица без костей, кабачки и батат"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "dinner": {
+        "zh": "番茄炒蛋、香煎豆腐、清炒彩虹胡萝卜、蒸土豆",
+        "en": "Tomato scrambled eggs, tofu, carrots & potatoes",
+        "ru": "Яичница с томатами, тофу, морковь и картофель"
+      },
+      "baby": [
+        {
+          "zh": "香蕉燕麦糊、酸奶",
+          "en": "Banana oatmeal & yogurt",
+          "ru": "Овсяная каша с бананом и йогурт"
+        },
+        {
+          "zh": "鸡腿肉西兰花软面",
+          "en": "Soft noodles with chicken and broccoli",
+          "ru": "Мягкая лапша с курицей и брокколи"
+        },
+        {
+          "zh": "番茄蒸蛋、豆腐胡萝卜碎、土豆泥",
+          "en": "Steamed egg with tomato, tofu, carrots & potatoes",
+          "ru": "Паровой омлет с томатом, тофу, морковь и картофель"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-05",
+      "dinner": {
+        "zh": "Mama’s food",
+        "en": "Mama’s food",
+        "ru": "Еда от бабушки"
+      },
+      "baby": [
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-06",
+      "dinner": {
+        "zh": "Mama’s food",
+        "en": "Mama’s food",
+        "ru": "Еда от бабушки"
+      },
+      "baby": [
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
         }
       ]
     }
@@ -842,6 +867,26 @@
     {
       "store": "Costco",
       "name": {
+        "zh": "有机鸡蛋",
+        "en": "Organic eggs",
+        "ru": "Органические яйца"
+      },
+      "quantity": {
+        "zh": "24 枚 · 1 盒",
+        "en": "24 eggs · 1 box",
+        "ru": "24 шт. · 1 уп."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "eggs",
+      "status": "buy"
+    },
+    {
+      "store": "Costco",
+      "name": {
         "zh": "有机老豆腐",
         "en": "Organic extra-firm tofu",
         "ru": "Органический твёрдый тофу"
@@ -852,51 +897,11 @@
         "ru": "16 oz × 4 · 1 наб."
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
       "id": "tofu",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机香菇",
-        "en": "Organic shiitake mushrooms",
-        "ru": "Органические грибы шиитаке"
-      },
-      "quantity": {
-        "zh": "8 oz 盒",
-        "en": "8 oz box",
-        "ru": "8 oz уп."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "shiitake",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机紫薯",
-        "en": "Organic purple sweet potatoes",
-        "ru": "Органический фиолетовый батат"
-      },
-      "quantity": {
-        "zh": "2 lb",
-        "en": "2 lb",
-        "ru": "2 lb"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "sweetpotato",
       "status": "buy"
     },
     {
@@ -907,9 +912,9 @@
         "ru": "Органическая пекинская капуста"
       },
       "quantity": {
-        "zh": "实收 1 颗",
-        "en": "实收 1 head",
-        "ru": "实收 1 шт."
+        "zh": "1 小颗",
+        "en": "1 小颗",
+        "ru": "1 小颗"
       },
       "note": {
         "zh": "",
@@ -917,67 +922,107 @@
         "ru": ""
       },
       "id": "cabbage",
-      "status": "received"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机宝宝菠菜",
-        "en": "Organic baby spinach",
-        "ru": "Органический молодой шпинат"
+        "zh": "有机红薯",
+        "en": "Organic garnet sweet potato",
+        "ru": "Органический красный батат"
       },
       "quantity": {
-        "zh": "实收 5 oz 盒",
-        "en": "实收 5 oz box",
-        "ru": "实收 5 oz уп."
+        "zh": "2.5 lb",
+        "en": "2.5 lb",
+        "ru": "2.5 lb"
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "spinach",
-      "status": "received"
+      "id": "sweetpotato",
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机西兰花",
-        "en": "Organic broccoli florets",
-        "ru": "Органические соцветия брокколи"
+        "zh": "有机西葫芦",
+        "en": "Organic zucchini",
+        "ru": "Органические кабачки"
       },
       "quantity": {
-        "zh": "实收 10 oz × 2 袋",
-        "en": "实收 10 oz × 2 bags",
-        "ru": "实收 10 oz × 2 пак."
+        "zh": "按差额称购",
+        "en": "按差额称购",
+        "ru": "按差额称购"
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "broccoli",
-      "status": "received"
+      "id": "zucchini",
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机 English 黄瓜",
-        "en": "Organic English cucumber",
-        "ru": "Органический английский огурец"
+        "zh": "有机彩虹胡萝卜",
+        "en": "Organic rainbow carrots",
+        "ru": "Органическая разноцветная морковь"
       },
       "quantity": {
-        "zh": "实收 4 根",
-        "en": "实收 4 pcs",
-        "ru": "实收 4 шт."
+        "zh": "32 oz",
+        "en": "32 oz",
+        "ru": "32 oz"
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "cucumber-english",
-      "status": "received"
+      "id": "carrot",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机炖牛肉块",
+        "en": "Organic beef stew meat",
+        "ru": "Органическая говядина для тушения"
+      },
+      "quantity": {
+        "zh": "按差额称购",
+        "en": "按差额称购",
+        "ru": "按差额称购"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "beef",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机原味宝宝酸奶",
+        "en": "Organic plain baby yogurt",
+        "ru": "Органический детский йогурт без добавок"
+      },
+      "quantity": {
+        "zh": "4 oz × 6 杯",
+        "en": "4 oz × 6 杯",
+        "ru": "4 oz × 6 杯"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "yogurt",
+      "status": "buy"
     }
   ],
   "inventoryModel": {
@@ -1557,7 +1602,7 @@
         "uses": {
           "turkey": 450,
           "eggs": 5,
-          "cabbage": 450,
+          "cabbage": 385,
           "potato": 850,
           "oil": 15
         }
@@ -1641,10 +1686,6 @@
         "type": "meal",
         "at": "2026-11-27T10:00:00-08:00",
         "uses": {
-          "apple": 50,
-          "oats": 20,
-          "eggs": 1,
-          "pancake": 1,
           "yogurt": 1
         }
       },
@@ -1652,24 +1693,13 @@
         "id": "2026-11-27-lunch",
         "type": "meal",
         "at": "2026-11-27T14:00:00-08:00",
-        "uses": {
-          "chicken": 30,
-          "carrot": 25,
-          "noodles": 25
-        }
+        "uses": {}
       },
       {
         "id": "2026-11-27-dinner",
         "type": "meal",
         "at": "2026-11-27T21:00:00-08:00",
-        "uses": {
-          "ribs": 1000,
-          "turkey": 30,
-          "carrot": 25,
-          "cabbage": 300,
-          "sweetpotato": 650,
-          "oil": 15
-        }
+        "uses": {}
       },
       {
         "id": "2026-11-28-breakfast",
@@ -1696,6 +1726,8 @@
         "type": "meal",
         "at": "2026-11-29T10:00:00-08:00",
         "uses": {
+          "apple": 50,
+          "oats": 20,
           "yogurt": 1
         }
       },
@@ -1703,12 +1735,220 @@
         "id": "2026-11-29-lunch",
         "type": "meal",
         "at": "2026-11-29T14:00:00-08:00",
-        "uses": {}
+        "uses": {
+          "chicken": 30,
+          "carrot": 25,
+          "noodles": 25
+        }
       },
       {
         "id": "2026-11-29-dinner",
         "type": "meal",
         "at": "2026-11-29T21:00:00-08:00",
+        "uses": {
+          "ribs": 1350,
+          "turkey": 30,
+          "chicken": 30,
+          "carrot": 25,
+          "cabbage": 360,
+          "sweetpotato": 850,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-11-30-breakfast",
+        "type": "meal",
+        "at": "2026-11-30T10:00:00-08:00",
+        "uses": {
+          "apple": 50,
+          "oats": 20,
+          "yogurt": 1,
+          "eggs": 1,
+          "pancake": 1
+        }
+      },
+      {
+        "id": "2026-11-30-lunch",
+        "type": "meal",
+        "at": "2026-11-30T14:00:00-08:00",
+        "uses": {
+          "beef": 30,
+          "carrot": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-11-30-dinner",
+        "type": "meal",
+        "at": "2026-11-30T21:00:00-08:00",
+        "uses": {
+          "chicken": 650,
+          "carrot": 385,
+          "potato": 850,
+          "ginger": 15,
+          "scallion": 20,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-01-breakfast",
+        "type": "meal",
+        "at": "2026-12-01T10:00:00-08:00",
+        "uses": {
+          "banana": 50,
+          "oats": 20,
+          "yogurt": 1,
+          "eggs": 1,
+          "pancake": 1
+        }
+      },
+      {
+        "id": "2026-12-01-lunch",
+        "type": "meal",
+        "at": "2026-12-01T14:00:00-08:00",
+        "uses": {
+          "chicken": 30,
+          "broccoli": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-01-dinner",
+        "type": "meal",
+        "at": "2026-12-01T21:00:00-08:00",
+        "uses": {
+          "turkey": 650,
+          "tomato": 250,
+          "broccoli": 385,
+          "sweetpotato": 850,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-02-breakfast",
+        "type": "meal",
+        "at": "2026-12-02T10:00:00-08:00",
+        "uses": {
+          "apple": 50,
+          "oats": 20,
+          "yogurt": 1,
+          "eggs": 1,
+          "pancake": 1
+        }
+      },
+      {
+        "id": "2026-12-02-lunch",
+        "type": "meal",
+        "at": "2026-12-02T14:00:00-08:00",
+        "uses": {
+          "chicken": 30,
+          "carrot": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-02-dinner",
+        "type": "meal",
+        "at": "2026-12-02T21:00:00-08:00",
+        "uses": {
+          "beef": 650,
+          "tomato": 500,
+          "cabbage": 385,
+          "potato": 850,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-03-breakfast",
+        "type": "meal",
+        "at": "2026-12-03T10:00:00-08:00",
+        "uses": {
+          "avocado": 40,
+          "oats": 20,
+          "yogurt": 1,
+          "eggs": 1,
+          "pancake": 1
+        }
+      },
+      {
+        "id": "2026-12-03-lunch",
+        "type": "meal",
+        "at": "2026-12-03T14:00:00-08:00",
+        "uses": {
+          "beef": 30,
+          "carrot": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-03-dinner",
+        "type": "meal",
+        "at": "2026-12-03T21:00:00-08:00",
+        "uses": {
+          "wings": 1034,
+          "chicken": 30,
+          "zucchini": 385,
+          "sweetpotato": 850,
+          "ginger": 15,
+          "scallion": 20,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-04-breakfast",
+        "type": "meal",
+        "at": "2026-12-04T10:00:00-08:00",
+        "uses": {
+          "banana": 50,
+          "oats": 20,
+          "yogurt": 1,
+          "eggs": 1,
+          "pancake": 1
+        }
+      },
+      {
+        "id": "2026-12-04-lunch",
+        "type": "meal",
+        "at": "2026-12-04T14:00:00-08:00",
+        "uses": {
+          "chicken": 30,
+          "broccoli": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-04-dinner",
+        "type": "meal",
+        "at": "2026-12-04T21:00:00-08:00",
+        "uses": {
+          "eggs": 5,
+          "tofu": 390,
+          "tomato": 360,
+          "carrot": 325,
+          "potato": 650,
+          "oil": 20
+        }
+      },
+      {
+        "id": "2026-12-05-breakfast",
+        "type": "meal",
+        "at": "2026-12-05T10:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-06-breakfast",
+        "type": "meal",
+        "at": "2026-12-06T10:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-06-routines-end",
+        "type": "meal",
+        "at": "2026-12-06T23:59:00-08:00",
         "uses": {}
       }
     ],
@@ -1753,5 +1993,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-11-29T00:00:10.078252-08:00"
+  "updatedAt": "2026-11-29T08:07:52.154477-08:00"
 }
