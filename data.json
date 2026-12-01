@@ -254,11 +254,11 @@
         "ru": "Масло авокадо"
       },
       "quantity": {
-        "zh": "0（已用完）",
-        "en": "0（已用完）",
-        "ru": "0（已用完）"
+        "zh": "2 L × 2 瓶",
+        "en": "2 L × 2 cups",
+        "ru": "2 L × 2 стаканчиков"
       },
-      "date": "2026-11-29",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "oil"
     },
@@ -314,11 +314,11 @@
         "ru": "Яйца"
       },
       "quantity": {
-        "zh": "56 枚",
-        "en": "56 eggs",
-        "ru": "56 шт."
+        "zh": "新购 24 枚 + 蓝壳蛋 1 盒",
+        "en": "新购 24 eggs + 蓝壳蛋 1 box",
+        "ru": "新购 24 шт. + 蓝壳蛋 1 уп."
       },
-      "date": "2026-11-20",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "eggs"
     },
@@ -329,11 +329,11 @@
         "ru": "Виноград"
       },
       "quantity": {
-        "zh": "2 份",
-        "en": "2 portion",
-        "ru": "2 порция"
+        "zh": "新购 1 盒",
+        "en": "新购 1 box",
+        "ru": "新购 1 уп."
       },
-      "date": "2026-11-19",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "grapes"
     },
@@ -539,11 +539,11 @@
         "ru": "Пак-чой"
       },
       "quantity": {
-        "zh": "0",
-        "en": "0",
-        "ru": "0"
+        "zh": "新购 1 包",
+        "en": "新购 1 pack",
+        "ru": "新购 1 уп."
       },
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "bokchoy"
     },
@@ -584,11 +584,11 @@
         "ru": "Огурцы"
       },
       "quantity": {
-        "zh": "4 根",
-        "en": "4 pcs",
-        "ru": "4 шт."
+        "zh": "新购 1.5 lb × 2 包",
+        "en": "新购 1.5 lb × 2 packs",
+        "ru": "新购 1.5 lb × 2 уп."
       },
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "cucumber"
     },
@@ -599,11 +599,11 @@
         "ru": "Сельдерей"
       },
       "quantity": {
-        "zh": "1 把",
-        "en": "1 bunch",
-        "ru": "1 связка"
+        "zh": "新购 1 包",
+        "en": "新购 1 pack",
+        "ru": "新购 1 уп."
       },
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "celery"
     },
@@ -674,11 +674,11 @@
         "ru": "Хлеб"
       },
       "quantity": {
-        "zh": "16 oz 条",
-        "en": "16 oz 条",
-        "ru": "16 oz 条"
+        "zh": "新购 1 组",
+        "en": "新购 1 set",
+        "ru": "新购 1 наб."
       },
-      "date": "2026-11-24",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "bread"
     },
@@ -719,11 +719,11 @@
         "ru": "Батат"
       },
       "quantity": {
-        "zh": "5 lb 1 袋",
-        "en": "5 lb 1 bag",
-        "ru": "5 lb 1 пак."
+        "zh": "新购 3 lb × 2 袋",
+        "en": "新购 3 lb × 2 bags",
+        "ru": "新购 3 lb × 2 пак."
       },
-      "date": "2026-11-19",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "sweetpotato"
     },
@@ -779,11 +779,11 @@
         "ru": "Говядина"
       },
       "quantity": {
-        "zh": "原有冷冻货 + 新购 1 包候选 1.61 kg",
-        "en": "原有冷冻货 + 新购 1 pack候选 1.61 kg",
-        "ru": "原有冷冻货 + 新购 1 уп.候选 1.61 kg"
+        "zh": "新购去骨牛短肋 1 包",
+        "en": "新购去骨牛短肋 1 pack",
+        "ru": "新购去骨牛短肋 1 уп."
       },
-      "date": "2026-11-19",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "beef"
     },
@@ -828,7 +828,7 @@
         "en": "2 lb × 2 boxes",
         "ru": "2 lb × 2 уп."
       },
-      "date": "2026-11-19",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "tomato"
     },
@@ -839,13 +839,58 @@
         "ru": "Безлактозное молоко"
       },
       "quantity": {
-        "zh": "3 盒",
-        "en": "3 boxes",
-        "ru": "3 уп."
+        "zh": "新购 1 组",
+        "en": "新购 1 set",
+        "ru": "新购 1 наб."
       },
-      "date": "2026-11-20",
+      "date": "2026-12-01",
       "expiry": "",
       "id": "lactose-free"
+    },
+    {
+      "name": {
+        "zh": "全脂牛奶",
+        "en": "Whole milk",
+        "ru": "Цельное молоко"
+      },
+      "quantity": {
+        "zh": "8 fl oz × 18 盒",
+        "en": "8 fl oz × 18 boxes",
+        "ru": "8 fl oz × 18 уп."
+      },
+      "date": "2026-12-01",
+      "expiry": "",
+      "id": "whole-milk"
+    },
+    {
+      "name": {
+        "zh": "无花果",
+        "en": "Figs",
+        "ru": "Инжир"
+      },
+      "quantity": {
+        "zh": "2 lb 盒",
+        "en": "2 lb box",
+        "ru": "2 lb уп."
+      },
+      "date": "2026-12-01",
+      "expiry": "",
+      "id": "figs"
+    },
+    {
+      "name": {
+        "zh": "四季豆",
+        "en": "Green beans",
+        "ru": "Стручковая фасоль"
+      },
+      "quantity": {
+        "zh": "2 lb 袋",
+        "en": "2 lb bag",
+        "ru": "2 lb пак."
+      },
+      "date": "2026-12-01",
+      "expiry": "",
+      "id": "green-beans"
     },
     {
       "name": {
@@ -882,7 +927,7 @@
         "ru": ""
       },
       "id": "eggs",
-      "status": "buy"
+      "status": "received"
     },
     {
       "store": "Costco",
@@ -912,9 +957,9 @@
         "ru": "Масло авокадо"
       },
       "quantity": {
-        "zh": "Costco 在售有机规格",
-        "en": "Costco 在售有机规格",
-        "ru": "Costco 在售有机规格"
+        "zh": "2 L/瓶 · 2 瓶",
+        "en": "2 L/瓶 · 2 cups",
+        "ru": "2 L/瓶 · 2 стаканчиков"
       },
       "note": {
         "zh": "",
@@ -922,7 +967,47 @@
         "ru": ""
       },
       "id": "oil",
-      "status": "buy"
+      "status": "received"
+    },
+    {
+      "store": "Costco",
+      "name": {
+        "zh": "番茄",
+        "en": "Tomatoes",
+        "ru": "Томаты"
+      },
+      "quantity": {
+        "zh": "2 lb/盒 · 2 盒",
+        "en": "2 lb/盒 · 2 boxes",
+        "ru": "2 lb/盒 · 2 уп."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "tomato",
+      "status": "received"
+    },
+    {
+      "store": "Costco",
+      "name": {
+        "zh": "红薯",
+        "en": "Sweet potatoes",
+        "ru": "Батат"
+      },
+      "quantity": {
+        "zh": "紫薯 3 lb/袋 · 2 袋",
+        "en": "紫薯 3 lb/袋 · 2 bags",
+        "ru": "紫薯 3 lb/袋 · 2 пак."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "sweetpotato",
+      "status": "received"
     },
     {
       "store": "Whole Foods",
@@ -942,26 +1027,6 @@
         "ru": ""
       },
       "id": "cabbage",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机红薯",
-        "en": "Organic garnet sweet potato",
-        "ru": "Органический красный батат"
-      },
-      "quantity": {
-        "zh": "2.5 lb",
-        "en": "2.5 lb",
-        "ru": "2.5 lb"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "sweetpotato",
       "status": "buy"
     },
     {
@@ -1012,9 +1077,9 @@
         "ru": "Органическая говядина для тушения"
       },
       "quantity": {
-        "zh": "按差额称购",
-        "en": "按差额称购",
-        "ru": "按差额称购"
+        "zh": "按称量后的差额补足",
+        "en": "按称量后的差额补足",
+        "ru": "按称量后的差额补足"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1316,9 +1381,9 @@
       {
         "id": "tomato",
         "name": {
-          "zh": "有机番茄",
-          "en": "Organic vine tomatoes",
-          "ru": "Органические томаты на ветке"
+          "zh": "番茄",
+          "en": "Tomatoes",
+          "ru": "Помидоры"
         },
         "unit": "g",
         "quantity": null,
@@ -2000,6 +2065,20 @@
         "item": "broccoli",
         "quantity": 566.9905,
         "at": "2026-11-24T20:38:00-08:00"
+      },
+      {
+        "id": "count-costco-2026-12-01-tomato",
+        "type": "count",
+        "item": "tomato",
+        "quantity": 1814.36948,
+        "at": "2026-12-01T12:57:52-08:00"
+      },
+      {
+        "id": "receipt-costco-2026-12-01-eggs",
+        "type": "receipt",
+        "item": "eggs",
+        "quantity": 24,
+        "at": "2026-12-01T12:57:52-08:00"
       }
     ],
     "dailyMinimumUses": [
@@ -2013,5 +2092,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-01T00:00:11.385443-08:00"
+  "updatedAt": "2026-12-01T12:59:15.934374-08:00"
 }
