@@ -1132,17 +1132,17 @@
         "ru": "Органические бананы"
       },
       "quantity": {
-        "zh": "预计 2 根中等大小",
-        "en": "预计 2 pcs中等大小",
-        "ru": "预计 2 шт.中等大小"
+        "zh": "散装 2 根",
+        "en": "散装 2 pcs",
+        "ru": "散装 2 шт."
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "banana",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -1152,17 +1152,17 @@
         "ru": "Органическая черника"
       },
       "quantity": {
-        "zh": "1 个小盒",
-        "en": "1 pcs小盒",
-        "ru": "1 шт.小盒"
+        "zh": "10 oz 袋",
+        "en": "10 oz bag",
+        "ru": "10 oz пак."
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "blueberries",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -2337,5 +2337,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-07T20:12:38.712321-08:00"
+  "updatedAt": "2026-12-07T20:15:02.593807-08:00"
 }
