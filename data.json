@@ -199,6 +199,181 @@
           "ru": "Еда от бабушки"
         }
       ]
+    },
+    {
+      "date": "2026-12-08",
+      "dinner": {
+        "zh": "待安排",
+        "en": "To be planned",
+        "ru": "Пока не запланировано"
+      },
+      "baby": [
+        {
+          "zh": "土豆鲜虾饼、香蕉",
+          "en": "Potato and shrimp cakes with banana",
+          "ru": "Картофельные оладьи с креветками и банан"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-09",
+      "dinner": {
+        "zh": "待安排",
+        "en": "To be planned",
+        "ru": "Пока не запланировано"
+      },
+      "baby": [
+        {
+          "zh": "香蕉燕麦小饼、全脂牛奶",
+          "en": "Banana-oat pancakes with whole milk",
+          "ru": "Банановые овсяные оладьи и цельное молоко"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-10",
+      "dinner": {
+        "zh": "待安排",
+        "en": "To be planned",
+        "ru": "Пока не запланировано"
+      },
+      "baby": [
+        {
+          "zh": "玉米鲜虾饼、压扁蓝莓",
+          "en": "Corn and shrimp cakes with flattened blueberries",
+          "ru": "Кукурузные оладьи с креветками и раздавленная черника"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-11",
+      "dinner": {
+        "zh": "待安排",
+        "en": "To be planned",
+        "ru": "Пока не запланировано"
+      },
+      "baby": [
+        {
+          "zh": "法式吐司条、水果",
+          "en": "French toast fingers and fruit",
+          "ru": "Полоски французского тоста и фрукты"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-12",
+      "dinner": {
+        "zh": "Mama’s food",
+        "en": "Mama’s food",
+        "ru": "Еда от бабушки"
+      },
+      "baby": [
+        {
+          "zh": "西葫芦鸡蛋饼、酸奶",
+          "en": "Zucchini and egg pancake with yogurt",
+          "ru": "Оладья из кабачка с яйцом и йогурт"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-13",
+      "dinner": {
+        "zh": "Mama’s food",
+        "en": "Mama’s food",
+        "ru": "Еда от бабушки"
+      },
+      "baby": [
+        {
+          "zh": "软煮小面条",
+          "en": "Soft-cooked small noodles",
+          "ru": "Мягкая мелкая лапша"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-14",
+      "dinner": {
+        "zh": "待安排",
+        "en": "To be planned",
+        "ru": "Пока не запланировано"
+      },
+      "baby": [
+        {
+          "zh": "重做这轮最喜欢的早餐",
+          "en": "Repeat the favorite breakfast from this round",
+          "ru": "Повтор любимого завтрака этого цикла"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        },
+        {
+          "zh": "待安排",
+          "en": "To be planned",
+          "ru": "Пока не запланировано"
+        }
+      ]
     }
   ],
   "inventory": [
@@ -917,116 +1092,76 @@
         "ru": "Органические яйца"
       },
       "quantity": {
-        "zh": "24 枚 · 1 盒",
-        "en": "24 eggs · 1 box",
-        "ru": "24 шт. · 1 уп."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "eggs",
-      "status": "received"
-    },
-    {
-      "store": "Costco",
-      "name": {
-        "zh": "有机老豆腐",
-        "en": "Organic extra-firm tofu",
-        "ru": "Органический твёрдый тофу"
-      },
-      "quantity": {
-        "zh": "16 oz × 4 · 1 组",
-        "en": "16 oz × 4 · 1 set",
-        "ru": "16 oz × 4 · 1 наб."
+        "zh": "24 枚/盒 · 按差额",
+        "en": "24 eggs/盒 · 按差额",
+        "ru": "24 шт./盒 · 按差额"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
         "en": "Check stock and buy only the shortfall",
         "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "tofu",
+      "id": "eggs",
       "status": "buy"
-    },
-    {
-      "store": "Costco",
-      "name": {
-        "zh": "牛油果油",
-        "en": "Avocado oil",
-        "ru": "Масло авокадо"
-      },
-      "quantity": {
-        "zh": "2 L/瓶 · 2 瓶",
-        "en": "2 L/瓶 · 2 cups",
-        "ru": "2 L/瓶 · 2 стаканчиков"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "oil",
-      "status": "received"
-    },
-    {
-      "store": "Costco",
-      "name": {
-        "zh": "番茄",
-        "en": "Tomatoes",
-        "ru": "Томаты"
-      },
-      "quantity": {
-        "zh": "2 lb/盒 · 2 盒",
-        "en": "2 lb/盒 · 2 boxes",
-        "ru": "2 lb/盒 · 2 уп."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "tomato",
-      "status": "received"
-    },
-    {
-      "store": "Costco",
-      "name": {
-        "zh": "红薯",
-        "en": "Sweet potatoes",
-        "ru": "Батат"
-      },
-      "quantity": {
-        "zh": "紫薯 3 lb/袋 · 2 袋",
-        "en": "紫薯 3 lb/袋 · 2 bags",
-        "ru": "紫薯 3 lb/袋 · 2 пак."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "sweetpotato",
-      "status": "received"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机大白菜",
-        "en": "Organic napa cabbage",
-        "ru": "Органическая пекинская капуста"
+        "zh": "新鲜虾仁（认证待核）",
+        "en": "Fresh shrimp (certification to verify)",
+        "ru": "Креветки (проверить сертификат)"
       },
       "quantity": {
-        "zh": "1 小颗",
-        "en": "1 小颗",
-        "ru": "1 小颗"
+        "zh": "按缺口称重",
+        "en": "按缺口称重",
+        "ru": "按缺口称重"
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "cabbage",
+      "id": "shrimp",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机香蕉",
+        "en": "Organic bananas",
+        "ru": "Органические бананы"
+      },
+      "quantity": {
+        "zh": "预计 2 根中等大小",
+        "en": "预计 2 pcs中等大小",
+        "ru": "预计 2 шт.中等大小"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "banana",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机蓝莓",
+        "en": "Organic blueberries",
+        "ru": "Органическая черника"
+      },
+      "quantity": {
+        "zh": "1 个小盒",
+        "en": "1 pcs小盒",
+        "ru": "1 шт.小盒"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "blueberries",
       "status": "buy"
     },
     {
@@ -1037,9 +1172,9 @@
         "ru": "Органические кабачки"
       },
       "quantity": {
-        "zh": "按差额称购",
-        "en": "按差额称购",
-        "ru": "按差额称购"
+        "zh": "1 根小的或按重补差",
+        "en": "1 pcs小的或按重补差",
+        "ru": "1 шт.小的或按重补差"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1052,54 +1187,14 @@
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机彩虹胡萝卜",
-        "en": "Organic rainbow carrots",
-        "ru": "Органическая разноцветная морковь"
-      },
-      "quantity": {
-        "zh": "32 oz",
-        "en": "32 oz",
-        "ru": "32 oz"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "carrot",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机炖牛肉块",
-        "en": "Organic beef stew meat",
-        "ru": "Органическая говядина для тушения"
-      },
-      "quantity": {
-        "zh": "按称量后的差额补足",
-        "en": "按称量后的差额补足",
-        "ru": "按称量后的差额补足"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "beef",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
         "zh": "有机原味宝宝酸奶",
         "en": "Organic plain baby yogurt",
         "ru": "Органический детский йогурт без добавок"
       },
       "quantity": {
-        "zh": "4 oz × 6 杯",
-        "en": "4 oz × 6 杯",
-        "ru": "4 oz × 6 杯"
+        "zh": "每盒 6 杯",
+        "en": "每盒 6 杯",
+        "ru": "每盒 6 杯"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -2035,6 +2130,82 @@
         "type": "meal",
         "at": "2026-12-06T23:59:00-08:00",
         "uses": {}
+      },
+      {
+        "id": "2026-12-08-breakfast-rotation",
+        "type": "meal",
+        "at": "2026-12-08T10:00:00-08:00",
+        "uses": {
+          "potato": 60,
+          "banana": 40,
+          "oil": 2,
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-09-breakfast-rotation",
+        "type": "meal",
+        "at": "2026-12-09T10:00:00-08:00",
+        "uses": {
+          "banana": 50,
+          "oats": 20,
+          "oil": 2,
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-10-breakfast-rotation",
+        "type": "meal",
+        "at": "2026-12-10T10:00:00-08:00",
+        "uses": {
+          "oil": 2,
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-11-breakfast-rotation",
+        "type": "meal",
+        "at": "2026-12-11T10:00:00-08:00",
+        "uses": {
+          "eggs": 1,
+          "banana": 40,
+          "oil": 2,
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-12-breakfast-rotation",
+        "type": "meal",
+        "at": "2026-12-12T10:00:00-08:00",
+        "uses": {
+          "zucchini": 40,
+          "eggs": 1,
+          "oil": 2,
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-13-breakfast-rotation",
+        "type": "meal",
+        "at": "2026-12-13T10:00:00-08:00",
+        "uses": {
+          "noodles": 25,
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-14-breakfast-rotation",
+        "type": "meal",
+        "at": "2026-12-14T10:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-14-routines-end",
+        "type": "meal",
+        "at": "2026-12-14T23:59:00-08:00",
+        "uses": {}
       }
     ],
     "adjustments": [
@@ -2092,5 +2263,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-07T00:00:21.233089-08:00"
+  "updatedAt": "2026-12-07T20:00:23.704265-08:00"
 }
