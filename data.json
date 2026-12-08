@@ -384,11 +384,11 @@
         "ru": "Детский йогурт"
       },
       "quantity": {
-        "zh": "11/20 实盘 10 杯 + 11/24 新收 6 杯",
-        "en": "11/20 实盘 10 杯 + 11/24 新收 6 杯",
-        "ru": "11/20 实盘 10 杯 + 11/24 新收 6 杯"
+        "zh": "0 杯",
+        "en": "0 杯",
+        "ru": "0 杯"
       },
-      "date": "2026-11-24",
+      "date": "2026-12-07",
       "expiry": "",
       "id": "yogurt"
     },
@@ -1192,14 +1192,14 @@
         "ru": "Органический детский йогурт без добавок"
       },
       "quantity": {
-        "zh": "每盒 6 杯",
-        "en": "每盒 6 杯",
-        "ru": "每盒 6 杯"
+        "zh": "6 杯/盒 × 2 盒",
+        "en": "6 杯/盒 × 2 boxes",
+        "ru": "6 杯/盒 × 2 уп."
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "yogurt",
       "status": "buy"
@@ -2210,6 +2210,13 @@
     ],
     "adjustments": [
       {
+        "id": "count-yogurt-2026-12-07",
+        "type": "count",
+        "item": "yogurt",
+        "quantity": 0,
+        "at": "2026-12-07T20:01:48-08:00"
+      },
+      {
         "id": "receipt-wfm-2026-11-24-yogurt",
         "type": "receipt",
         "item": "yogurt",
@@ -2263,5 +2270,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-07T20:00:23.704265-08:00"
+  "updatedAt": "2026-12-07T20:02:01.597137-08:00"
 }
