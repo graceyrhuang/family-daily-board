@@ -1107,9 +1107,9 @@
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "新鲜虾仁（认证待核）",
-        "en": "Fresh shrimp (certification to verify)",
-        "ru": "Креветки (проверить сертификат)"
+        "zh": "虾仁（有机货源待解决）",
+        "en": "Shrimp (organic source pending)",
+        "ru": "Креветки (идёт поиск органических)"
       },
       "quantity": {
         "zh": "按缺口称重",
@@ -1117,9 +1117,9 @@
         "ru": "按缺口称重"
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "shrimp",
       "status": "buy"
@@ -1172,17 +1172,57 @@
         "ru": "Органические кабачки"
       },
       "quantity": {
-        "zh": "1 根小的或按重补差",
-        "en": "1 pcs小的或按重补差",
-        "ru": "1 шт.小的或按重补差"
+        "zh": "1 根",
+        "en": "1",
+        "ru": "1 шт."
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "zucchini",
-      "status": "buy"
+      "status": "cart"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机宝宝菠菜",
+        "en": "Organic baby spinach",
+        "ru": "Органический молодой шпинат"
+      },
+      "quantity": {
+        "zh": "5 oz 盒",
+        "en": "5 oz box",
+        "ru": "5 oz уп."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "spinach",
+      "status": "cart"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机西兰花",
+        "en": "Organic broccoli florets",
+        "ru": "Органические соцветия брокколи"
+      },
+      "quantity": {
+        "zh": "10 oz 袋",
+        "en": "10 oz bag",
+        "ru": "10 oz пак."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "broccoli",
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -2297,5 +2337,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-07T20:07:27.433314-08:00"
+  "updatedAt": "2026-12-07T20:12:38.712321-08:00"
 }
