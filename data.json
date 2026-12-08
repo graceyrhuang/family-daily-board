@@ -889,6 +889,21 @@
     },
     {
       "name": {
+        "zh": "甜玉米",
+        "en": "Sweet corn",
+        "ru": "Сладкая кукуруза"
+      },
+      "quantity": {
+        "zh": "0 g",
+        "en": "0 g",
+        "ru": "0 g"
+      },
+      "date": "2026-12-07",
+      "expiry": "",
+      "id": "sweet-corn"
+    },
+    {
+      "name": {
         "zh": "红薯",
         "en": "Sweet potatoes",
         "ru": "Батат"
@@ -1167,6 +1182,26 @@
     {
       "store": "Whole Foods",
       "name": {
+        "zh": "有机甜玉米粒",
+        "en": "Organic sweet corn kernels",
+        "ru": "Органические зёрна сладкой кукурузы"
+      },
+      "quantity": {
+        "zh": "16 oz 袋",
+        "en": "16 oz bag",
+        "ru": "16 oz пак."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "sweet-corn",
+      "status": "cart"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
         "zh": "有机西葫芦",
         "en": "Organic zucchini",
         "ru": "Органические кабачки"
@@ -1269,6 +1304,17 @@
     "version": 1,
     "timeZone": "America/Los_Angeles",
     "items": [
+      {
+        "id": "sweet-corn",
+        "name": {
+          "zh": "甜玉米",
+          "en": "Sweet corn",
+          "ru": "Сладкая кукуруза"
+        },
+        "unit": "g",
+        "quantity": 0,
+        "asOf": "2026-12-07T20:26:59-08:00"
+      },
       {
         "id": "yogurt",
         "name": {
@@ -2218,6 +2264,7 @@
         "type": "meal",
         "at": "2026-12-10T10:00:00-08:00",
         "uses": {
+          "sweet-corn": 35,
           "oil": 2,
           "yogurt": 1
         }
@@ -2337,5 +2384,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-07T20:15:02.593807-08:00"
+  "updatedAt": "2026-12-07T20:27:22.074928-08:00"
 }
