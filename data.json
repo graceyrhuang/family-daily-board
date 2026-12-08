@@ -879,11 +879,11 @@
         "ru": "Картофель"
       },
       "quantity": {
-        "zh": "10 lb 1 袋",
-        "en": "10 lb 1 bag",
-        "ru": "10 lb 1 пак."
+        "zh": "0 g",
+        "en": "0 g",
+        "ru": "0 g"
       },
-      "date": "2026-11-19",
+      "date": "2026-12-07",
       "expiry": "",
       "id": "potato"
     },
@@ -1202,7 +1202,27 @@
         "ru": ""
       },
       "id": "yogurt",
-      "status": "buy"
+      "status": "cart"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机黄土豆",
+        "en": "Organic yellow potato",
+        "ru": "Органический жёлтый картофель"
+      },
+      "quantity": {
+        "zh": "1 个",
+        "en": "1",
+        "ru": "1 шт."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "potato",
+      "status": "cart"
     }
   ],
   "inventoryModel": {
@@ -2210,6 +2230,13 @@
     ],
     "adjustments": [
       {
+        "id": "count-potato-2026-12-07",
+        "type": "count",
+        "item": "potato",
+        "quantity": 0,
+        "at": "2026-12-07T20:06:41-08:00"
+      },
+      {
         "id": "count-yogurt-2026-12-07",
         "type": "count",
         "item": "yogurt",
@@ -2270,5 +2297,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-07T20:02:01.597137-08:00"
+  "updatedAt": "2026-12-07T20:07:27.433314-08:00"
 }
