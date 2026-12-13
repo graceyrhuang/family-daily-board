@@ -1088,6 +1088,26 @@
     {
       "store": "Whole Foods",
       "name": {
+        "zh": "有机原味宝宝酸奶",
+        "en": "Organic plain baby yogurt",
+        "ru": "Органический детский йогурт без добавок"
+      },
+      "quantity": {
+        "zh": "6 杯/盒",
+        "en": "6 杯/盒",
+        "ru": "6 杯/盒"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "yogurt",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
         "zh": "有机黄土豆",
         "en": "Organic yellow potato",
         "ru": "Органический жёлтый картофель"
@@ -1133,9 +1153,9 @@
         "ru": "Органический твёрдый тофу"
       },
       "quantity": {
-        "zh": "净可用 430 g；通常 14–16 oz 1 盒或按差额",
-        "en": "净可用 430 g；通常 14–16 oz 1 box或按差额",
-        "ru": "净可用 430 g；通常 14–16 oz 1 уп.或按差额"
+        "zh": "净可用 430 g；零库存时 16 oz 盒",
+        "en": "净可用 430 g；零库存时 16 oz box",
+        "ru": "净可用 430 g；零库存时 16 oz уп."
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1153,14 +1173,14 @@
         "ru": "Органический шпинат"
       },
       "quantity": {
-        "zh": "净可用 410 g",
-        "en": "净可用 410 g",
-        "ru": "净可用 410 g"
+        "zh": "净可用 410 g；零库存时 5 oz × 3 盒或合格等量包装",
+        "en": "净可用 410 g；零库存时 5 oz × 3 box或合格等量包装",
+        "ru": "净可用 410 g；零库存时 5 oz × 3 уп.或合格等量包装"
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "spinach",
       "status": "buy"
@@ -1293,14 +1313,14 @@
         "ru": "Органические бананы"
       },
       "quantity": {
-        "zh": "1 把",
-        "en": "1 bunch",
-        "ru": "1 связка"
+        "zh": "散装按可食差额补足",
+        "en": "散装按可食差额补足",
+        "ru": "散装按可食差额补足"
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
       "id": "banana",
       "status": "buy"
@@ -1313,9 +1333,9 @@
         "ru": "Органический виноград"
       },
       "quantity": {
-        "zh": "按称重差额；若半盒少于 900 g",
-        "en": "按称重差额；若半盒少于 900 g",
-        "ru": "按称重差额；若半盒少于 900 g"
+        "zh": "按去梗可食重量补到 600 g",
+        "en": "按去梗可食重量补到 600 g",
+        "ru": "按去梗可食重量补到 600 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1393,9 +1413,9 @@
         "ru": "Очищенные креветки без жилки"
       },
       "quantity": {
-        "zh": "净可用 50 g",
-        "en": "净可用 50 g",
-        "ru": "净可用 50 g"
+        "zh": "家中净可用 50 g",
+        "en": "家中净可用 50 g",
+        "ru": "家中净可用 50 g"
       },
       "note": {
         "zh": "",
@@ -1423,6 +1443,26 @@
         "ru": ""
       },
       "id": "breakfast-staples",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机手抓饼与姜葱蒜",
+        "en": "Organic scallion pancakes, ginger, scallions and garlic",
+        "ru": "Органические лепёшки, имбирь, зелёный лук и чеснок"
+      },
+      "quantity": {
+        "zh": "手抓饼 5 张、姜 30 g、葱 40 g、蒜 8 g",
+        "en": "手抓饼 5 张、姜 30 g、葱 40 g、蒜 8 g",
+        "ru": "手抓饼 5 张、姜 30 g、葱 40 g、蒜 8 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "pancake-and-aromatics",
       "status": "buy"
     }
   ],
@@ -2433,6 +2473,7 @@
         "type": "meal",
         "at": "2026-12-14T10:00:00-08:00",
         "uses": {
+          "pancake": 1,
           "potato": 60,
           "banana": 340,
           "oil": 2,
@@ -2466,6 +2507,7 @@
         "type": "meal",
         "at": "2026-12-15T10:00:00-08:00",
         "uses": {
+          "pancake": 1,
           "banana": 50,
           "oats": 20,
           "oil": 2,
@@ -2500,6 +2542,7 @@
         "type": "meal",
         "at": "2026-12-16T10:00:00-08:00",
         "uses": {
+          "pancake": 1,
           "sweet-corn": 35,
           "oil": 2,
           "yogurt": 1,
@@ -2533,6 +2576,7 @@
         "type": "meal",
         "at": "2026-12-17T10:00:00-08:00",
         "uses": {
+          "pancake": 1,
           "eggs": 2,
           "pear": 340,
           "oil": 2,
@@ -2568,6 +2612,7 @@
         "type": "meal",
         "at": "2026-12-18T10:00:00-08:00",
         "uses": {
+          "pancake": 1,
           "zucchini": 40,
           "eggs": 2,
           "oil": 2,
@@ -2629,6 +2674,13 @@
       }
     ],
     "adjustments": [
+      {
+        "id": "count-wings-weight-unknown-2026-12-12",
+        "type": "count",
+        "item": "wings",
+        "quantity": null,
+        "at": "2026-12-12T20:10:41-08:00"
+      },
       {
         "id": "count-potato-2026-12-07",
         "type": "count",
@@ -2718,5 +2770,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-13T00:02:06.474136-08:00"
+  "updatedAt": "2026-12-13T08:05:00.299410-08:00"
 }
