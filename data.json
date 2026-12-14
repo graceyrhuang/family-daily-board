@@ -1,68 +1,6 @@
 {
   "menus": [
     {
-      "date": "2026-12-12",
-      "dinner": {
-        "zh": "Mama’s food",
-        "en": "Mama’s food",
-        "ru": "Еда от бабушки"
-      },
-      "baby": [
-        {
-          "zh": "西葫芦鸡蛋饼、酸奶",
-          "en": "Zucchini and egg pancake with yogurt",
-          "ru": "Оладья из кабачка с яйцом и йогурт"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        }
-      ]
-    },
-    {
-      "date": "2026-12-13",
-      "dinner": {
-        "zh": "Mama’s food",
-        "en": "Mama’s food",
-        "ru": "Еда от бабушки"
-      },
-      "baby": [
-        {
-          "zh": "软煮小面条",
-          "en": "Soft-cooked small noodles",
-          "ru": "Мягкая мелкая лапша"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        },
-        {
-          "zh": "Mama’s food",
-          "en": "Mama’s food",
-          "ru": "Еда от бабушки"
-        }
-      ],
-      "fruit": [
-        {
-          "zh": "葡萄",
-          "en": "Grapes",
-          "ru": "Виноград"
-        },
-        {
-          "zh": "香蕉",
-          "en": "Banana",
-          "ru": "Банан"
-        }
-      ]
-    },
-    {
       "date": "2026-12-14",
       "dinner": {
         "zh": "姜葱豆腐配蒜香四季豆和紫薯；可选另配姜葱蒸鸡腿",
@@ -2911,5 +2849,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-13T19:55:06.254233-08:00"
+  "updatedAt": "2026-12-14T00:04:53.225510-08:00"
 }
