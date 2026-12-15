@@ -268,11 +268,11 @@
         "ru": "Детский йогурт"
       },
       "quantity": {
-        "zh": "6 盒",
-        "en": "6 boxes",
-        "ru": "6 уп."
+        "zh": "6 杯",
+        "en": "6 杯",
+        "ru": "6 杯"
       },
-      "date": "2026-12-12",
+      "date": "2026-12-15",
       "expiry": "",
       "id": "yogurt"
     },
@@ -728,6 +728,51 @@
     },
     {
       "name": {
+        "zh": "土豆",
+        "en": "Potatoes",
+        "ru": "Картофель"
+      },
+      "quantity": {
+        "zh": "4 个",
+        "en": "4 pcs",
+        "ru": "4 шт."
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "potato"
+    },
+    {
+      "name": {
+        "zh": "意面",
+        "en": "Pasta",
+        "ru": "Паста"
+      },
+      "quantity": {
+        "zh": "500 g",
+        "en": "500 g",
+        "ru": "500 g"
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "pantry-pasta"
+    },
+    {
+      "name": {
+        "zh": "老豆腐",
+        "en": "Extra-firm tofu",
+        "ru": "Твёрдый тофу"
+      },
+      "quantity": {
+        "zh": "500 g",
+        "en": "500 g",
+        "ru": "500 g"
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "tofu"
+    },
+    {
+      "name": {
         "zh": "红薯",
         "en": "Sweet potatoes",
         "ru": "Батат"
@@ -1011,17 +1056,17 @@
         "ru": "Органический детский йогурт без добавок"
       },
       "quantity": {
-        "zh": "6 杯/盒",
-        "en": "6 杯/盒",
-        "ru": "6 杯/盒"
+        "zh": "4 oz 每杯 × 6 杯 盒",
+        "en": "4 oz 每杯 × 6 杯 box",
+        "ru": "4 oz 每杯 × 6 杯 уп."
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "yogurt",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -1031,9 +1076,9 @@
         "ru": "Органический жёлтый картофель"
       },
       "quantity": {
-        "zh": "净可用 1,430 g",
-        "en": "净可用 1,430 g",
-        "ru": "净可用 1,430 g"
+        "zh": "剩余菜单 1,370 g",
+        "en": "剩余菜单 1,370 g",
+        "ru": "剩余菜单 1,370 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1071,9 +1116,9 @@
         "ru": "Органический твёрдый тофу"
       },
       "quantity": {
-        "zh": "净可用 1,120 g；零库存时 16 oz × 3 或 14 oz × 3",
-        "en": "净可用 1,120 g；零库存时 16 oz × 3 或 14 oz × 3",
-        "ru": "净可用 1,120 g；零库存时 16 oz × 3 或 14 oz × 3"
+        "zh": "计划 520 g；实有 500 g",
+        "en": "计划 520 g；实有 500 g",
+        "ru": "计划 520 g；实有 500 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1311,17 +1356,17 @@
         "ru": "Органическая замороженная дикая черника"
       },
       "quantity": {
-        "zh": "最小冷冻包装 1 袋",
-        "en": "最小冷冻包装 1 bag",
-        "ru": "最小冷冻包装 1 пак."
+        "zh": "10 oz 袋（ 284 g）",
+        "en": "10 oz bag（ 284 g）",
+        "ru": "10 oz пак.（ 284 g）"
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "blueberry",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -1331,17 +1376,17 @@
         "ru": "Органические зёрна сладкой кукурузы"
       },
       "quantity": {
-        "zh": "净可用 215 g",
-        "en": "净可用 215 g",
-        "ru": "净可用 215 g"
+        "zh": "16 oz 袋（ 454 g）",
+        "en": "16 oz bag（ 454 g）",
+        "ru": "16 oz пак.（ 454 g）"
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "sweet-corn",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -1411,17 +1456,17 @@
         "ru": "Органическая красная чечевица"
       },
       "quantity": {
-        "zh": "干重 490 g",
-        "en": "干重 490 g",
-        "ru": "干重 490 g"
+        "zh": "365 有机干红扁豆 16 oz × 2 袋（ 907 g）",
+        "en": "365 有机干红扁豆 16 oz × 2 bags（ 907 g）",
+        "ru": "365 有机干红扁豆 16 oz × 2 пак.（ 907 g）"
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "red-lentils",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -1431,14 +1476,14 @@
         "ru": "Органическая цельнозерновая паста"
       },
       "quantity": {
-        "zh": "干重 320 g",
-        "en": "干重 320 g",
-        "ru": "干重 320 g"
+        "zh": "今晚 320 g；现有意面 500 g",
+        "en": "今晚 320 g；现有意面 500 g",
+        "ru": "今晚 320 g；现有意面 500 g"
       },
       "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
+        "zh": "",
+        "en": "",
+        "ru": ""
       },
       "id": "whole-wheat-pasta",
       "status": "buy"
@@ -1934,6 +1979,39 @@
         "quantity": null,
         "asOf": "2026-11-19T00:00:00-08:00",
         "unit": "piece"
+      },
+      {
+        "id": "red-lentils",
+        "name": {
+          "zh": "红扁豆",
+          "en": "Red lentils",
+          "ru": "Красная чечевица"
+        },
+        "unit": "g",
+        "quantity": 0,
+        "asOf": "2026-12-15T13:23:00-08:00"
+      },
+      {
+        "id": "pantry-pasta",
+        "name": {
+          "zh": "意面",
+          "en": "Pasta",
+          "ru": "Паста"
+        },
+        "unit": "g",
+        "quantity": 500,
+        "asOf": "2026-12-15T13:23:00-08:00"
+      },
+      {
+        "id": "blueberry",
+        "name": {
+          "zh": "蓝莓",
+          "en": "Blueberries",
+          "ru": "Черника"
+        },
+        "unit": "g",
+        "quantity": 0,
+        "asOf": "2026-12-15T13:23:00-08:00"
       }
     ],
     "meals": [
@@ -2593,7 +2671,8 @@
           "tomato": 500,
           "spinach": 385,
           "potato": 60,
-          "oil": 15
+          "oil": 15,
+          "red-lentils": 280
         }
       },
       {
@@ -2605,7 +2684,8 @@
           "sweet-corn": 35,
           "oil": 2,
           "yogurt": 1,
-          "apple": 300
+          "apple": 300,
+          "blueberry": 35
         }
       },
       {
@@ -2721,7 +2801,8 @@
           "carrot": 300,
           "tomato": 350,
           "potato": 600,
-          "oil": 15
+          "oil": 15,
+          "red-lentils": 210
         }
       },
       {
@@ -2836,6 +2917,34 @@
         "item": "zucchini",
         "quantity": 0,
         "at": "2026-12-12T20:10:41-08:00"
+      },
+      {
+        "id": "count-yogurt-2026-12-15",
+        "type": "count",
+        "item": "yogurt",
+        "quantity": 6,
+        "at": "2026-12-15T13:23:00-08:00"
+      },
+      {
+        "id": "count-tofu-2026-12-15",
+        "type": "count",
+        "item": "tofu",
+        "quantity": 500,
+        "at": "2026-12-15T13:23:00-08:00"
+      },
+      {
+        "id": "count-potato-2026-12-15",
+        "type": "count",
+        "item": "potato",
+        "quantity": null,
+        "at": "2026-12-15T13:23:00-08:00"
+      },
+      {
+        "id": "count-sweet-corn-2026-12-15",
+        "type": "count",
+        "item": "sweet-corn",
+        "quantity": 0,
+        "at": "2026-12-15T13:23:00-08:00"
       }
     ],
     "dailyMinimumUses": [
@@ -2849,5 +2958,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-15T08:52:53.627171-08:00"
+  "updatedAt": "2026-12-15T13:26:45.262116-08:00"
 }
