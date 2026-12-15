@@ -1091,9 +1091,9 @@
         "ru": "Органический шпинат"
       },
       "quantity": {
-        "zh": "净可用 410 g；零库存时 5 oz × 3 盒或合格等量包装",
-        "en": "净可用 410 g；零库存时 5 oz × 3 box或合格等量包装",
-        "ru": "净可用 410 g；零库存时 5 oz × 3 уп.或合格等量包装"
+        "zh": "365 有机嫩菠菜 16 oz 盒（ 454 g）",
+        "en": "365 有机嫩菠菜 16 oz box（ 454 g）",
+        "ru": "365 有机嫩菠菜 16 oz уп.（ 454 g）"
       },
       "note": {
         "zh": "",
@@ -1101,7 +1101,7 @@
         "ru": ""
       },
       "id": "spinach",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -1131,9 +1131,9 @@
         "ru": "Органические кабачки"
       },
       "quantity": {
-        "zh": "500–600 g",
-        "en": "500–600 g",
-        "ru": "500–600 g"
+        "zh": "散装 3 根",
+        "en": "散装 3 pcs",
+        "ru": "散装 3 шт."
       },
       "note": {
         "zh": "",
@@ -1141,7 +1141,7 @@
         "ru": ""
       },
       "id": "zucchini",
-      "status": "buy"
+      "status": "cart"
     },
     {
       "store": "Whole Foods",
@@ -2849,5 +2849,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-15T00:02:39.637835-08:00"
+  "updatedAt": "2026-12-15T08:52:53.627171-08:00"
 }
