@@ -268,9 +268,9 @@
         "ru": "Детский йогурт"
       },
       "quantity": {
-        "zh": "6 杯",
-        "en": "6 杯",
-        "ru": "6 杯"
+        "zh": "18 杯",
+        "en": "18 杯",
+        "ru": "18 杯"
       },
       "date": "2026-12-15",
       "expiry": "",
@@ -403,11 +403,11 @@
         "ru": "Авокадо"
       },
       "quantity": {
-        "zh": "8 个",
-        "en": "8 pcs",
-        "ru": "8 шт."
+        "zh": "新收 4 个",
+        "en": "新收 4 pcs",
+        "ru": "新收 4 шт."
       },
-      "date": "2026-11-19",
+      "date": "2026-12-15",
       "expiry": "",
       "id": "avocado"
     },
@@ -433,11 +433,11 @@
         "ru": "Бананы"
       },
       "quantity": {
-        "zh": "2 根",
-        "en": "2 pcs",
-        "ru": "2 шт."
+        "zh": "新收 2.72 lb",
+        "en": "新收 2.72 lb",
+        "ru": "新收 2.72 lb"
       },
-      "date": "2026-12-12",
+      "date": "2026-12-15",
       "expiry": "",
       "id": "banana"
     },
@@ -485,6 +485,21 @@
       "date": "2026-11-24",
       "expiry": "",
       "id": "scallion"
+    },
+    {
+      "name": {
+        "zh": "菠菜",
+        "en": "Spinach",
+        "ru": "Шпинат"
+      },
+      "quantity": {
+        "zh": "1 把",
+        "en": "1 bunch",
+        "ru": "1 связка"
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "spinach"
     },
     {
       "name": {
@@ -538,11 +553,11 @@
         "ru": "Пекинская капуста"
       },
       "quantity": {
-        "zh": "1 颗",
-        "en": "1 head",
-        "ru": "1 шт."
+        "zh": "新收 2.03 lb",
+        "en": "新收 2.03 lb",
+        "ru": "新收 2.03 lb"
       },
-      "date": "2026-11-24",
+      "date": "2026-12-15",
       "expiry": "",
       "id": "cabbage"
     },
@@ -688,11 +703,11 @@
         "ru": "Хлеб"
       },
       "quantity": {
-        "zh": "新购 1 组",
-        "en": "新购 1 set",
-        "ru": "新购 1 наб."
+        "zh": "新收法棍 1 根",
+        "en": "新收法棍 1",
+        "ru": "新收法棍 1 шт."
       },
-      "date": "2026-12-01",
+      "date": "2026-12-15",
       "expiry": "",
       "id": "bread"
     },
@@ -755,6 +770,21 @@
       "date": "2026-12-15",
       "expiry": "",
       "id": "tofu"
+    },
+    {
+      "name": {
+        "zh": "紫薯",
+        "en": "Purple sweet potatoes",
+        "ru": "Фиолетовый батат"
+      },
+      "quantity": {
+        "zh": "2.63 lb",
+        "en": "2.63 lb",
+        "ru": "2.63 lb"
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "sweetpotato"
     },
     {
       "name": {
@@ -935,6 +965,66 @@
       "date": "2026-11-19",
       "expiry": "",
       "id": "ginger"
+    },
+    {
+      "name": {
+        "zh": "绿叶生菜",
+        "en": "Green leaf lettuce",
+        "ru": "Зелёный листовой салат"
+      },
+      "quantity": {
+        "zh": "1 棵",
+        "en": "1 heads",
+        "ru": "1 шт."
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "green-leaf-lettuce"
+    },
+    {
+      "name": {
+        "zh": "橘子",
+        "en": "Mandarins",
+        "ru": "Мандарины"
+      },
+      "quantity": {
+        "zh": "3 lb 袋",
+        "en": "3 lb bag",
+        "ru": "3 lb пак."
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "mandarins"
+    },
+    {
+      "name": {
+        "zh": "软椒盐面包块",
+        "en": "Soft pretzel bites",
+        "ru": "Мягкие кусочки кренделя"
+      },
+      "quantity": {
+        "zh": "12.3 oz 包",
+        "en": "12.3 oz pack",
+        "ru": "12.3 oz уп."
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "pretzel-bites"
+    },
+    {
+      "name": {
+        "zh": "康普茶",
+        "en": "Kombucha",
+        "ru": "Комбуча"
+      },
+      "quantity": {
+        "zh": "16 fl oz × 2 瓶",
+        "en": "16 fl oz × 2 cups",
+        "ru": "16 fl oz × 2 стаканчиков"
+      },
+      "date": "2026-12-15",
+      "expiry": "",
+      "id": "kombucha"
     }
   ],
   "shopping": [
@@ -1026,9 +1116,9 @@
         "ru": "Органический детский йогурт без добавок"
       },
       "quantity": {
-        "zh": "4 oz 每杯 × 6 杯 盒",
-        "en": "4 oz 每杯 × 6 杯 box",
-        "ru": "4 oz 每杯 × 6 杯 уп."
+        "zh": "4 oz × 6 杯 × 2 盒",
+        "en": "4 oz × 6 杯 × 2 boxes",
+        "ru": "4 oz × 6 杯 × 2 уп."
       },
       "note": {
         "zh": "",
@@ -1036,7 +1126,7 @@
         "ru": ""
       },
       "id": "yogurt",
-      "status": "cart"
+      "status": "received"
     },
     {
       "store": "Whole Foods",
@@ -1066,17 +1156,17 @@
         "ru": "Органический фиолетовый или гранатовый батат"
       },
       "quantity": {
-        "zh": "有机紫薯 4 个",
-        "en": "有机紫薯 4 pcs",
-        "ru": "有机紫薯 4 шт."
+        "zh": "共需 1,500 g，差 307 g",
+        "en": "共需 1,500 g, 差 307 g",
+        "ru": "共需 1,500 g, 差 307 g"
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
       "id": "sweetpotato",
-      "status": "cart"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
@@ -1106,17 +1196,17 @@
         "ru": "Органический шпинат"
       },
       "quantity": {
-        "zh": "365 有机嫩菠菜 16 oz 盒（ 454 g）",
-        "en": "365 有机嫩菠菜 16 oz box（ 454 g）",
-        "ru": "365 有机嫩菠菜 16 oz уп.（ 454 g）"
+        "zh": "已收 1 把",
+        "en": "已收 1 bunch",
+        "ru": "已收 1 связка"
       },
       "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
       },
       "id": "spinach",
-      "status": "cart"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
@@ -1156,7 +1246,7 @@
         "ru": ""
       },
       "id": "zucchini",
-      "status": "cart"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
@@ -1246,9 +1336,9 @@
         "ru": "Органические бананы"
       },
       "quantity": {
-        "zh": "散装按可食差额补足",
-        "en": "散装按可食差额补足",
-        "ru": "散装按可食差额补足"
+        "zh": "周五至周日可食部共 430 g",
+        "en": "周五至周日可食部共 430 g",
+        "ru": "周五至周日可食部共 430 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1266,9 +1356,9 @@
         "ru": "Органический виноград"
       },
       "quantity": {
-        "zh": "有机无籽绿葡萄 1 袋",
-        "en": "有机无籽绿葡萄 1 bag",
-        "ru": "有机无籽绿葡萄 1 пак."
+        "zh": "周五 300 g",
+        "en": "周五 300 g",
+        "ru": "周五 300 g"
       },
       "note": {
         "zh": "",
@@ -1276,7 +1366,7 @@
         "ru": ""
       },
       "id": "grapes",
-      "status": "cart"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
@@ -1326,9 +1416,9 @@
         "ru": "Органическая замороженная дикая черника"
       },
       "quantity": {
-        "zh": "10 oz 袋（ 284 g）",
-        "en": "10 oz bag（ 284 g）",
-        "ru": "10 oz пак.（ 284 g）"
+        "zh": "35 g",
+        "en": "35 g",
+        "ru": "35 g"
       },
       "note": {
         "zh": "",
@@ -1336,7 +1426,7 @@
         "ru": ""
       },
       "id": "blueberry",
-      "status": "cart"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
@@ -1346,9 +1436,9 @@
         "ru": "Органические зёрна сладкой кукурузы"
       },
       "quantity": {
-        "zh": "16 oz 袋（ 454 g）",
-        "en": "16 oz bag（ 454 g）",
-        "ru": "16 oz пак.（ 454 g）"
+        "zh": "215 g",
+        "en": "215 g",
+        "ru": "215 g"
       },
       "note": {
         "zh": "",
@@ -1356,7 +1446,7 @@
         "ru": ""
       },
       "id": "sweet-corn",
-      "status": "cart"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
@@ -1426,9 +1516,9 @@
         "ru": "Органическая красная чечевица"
       },
       "quantity": {
-        "zh": "365 有机干红扁豆 16 oz × 2 袋（ 907 g）",
-        "en": "365 有机干红扁豆 16 oz × 2 bags（ 907 g）",
-        "ru": "365 有机干红扁豆 16 oz × 2 пак.（ 907 g）"
+        "zh": "490 g",
+        "en": "490 g",
+        "ru": "490 g"
       },
       "note": {
         "zh": "",
@@ -1436,7 +1526,7 @@
         "ru": ""
       },
       "id": "red-lentils",
-      "status": "cart"
+      "status": "buy"
     },
     {
       "store": "Whole Foods",
@@ -2929,6 +3019,34 @@
         "item": "sweet-corn",
         "quantity": 0,
         "at": "2026-12-15T13:23:00-08:00"
+      },
+      {
+        "id": "receipt-grocery-2026-12-15-late-yogurt",
+        "type": "receipt",
+        "item": "yogurt",
+        "quantity": 12,
+        "at": "2026-12-15T17:09:00-08:00"
+      },
+      {
+        "id": "receipt-grocery-2026-12-15-late-sweetpotato",
+        "type": "receipt",
+        "item": "sweetpotato",
+        "quantity": 1192.95,
+        "at": "2026-12-15T17:09:00-08:00"
+      },
+      {
+        "id": "count-grocery-2026-12-15-late-spinach",
+        "type": "count",
+        "item": "spinach",
+        "quantity": null,
+        "at": "2026-12-15T17:09:00-08:00"
+      },
+      {
+        "id": "count-grocery-2026-12-15-late-cabbage",
+        "type": "count",
+        "item": "cabbage",
+        "quantity": null,
+        "at": "2026-12-15T17:09:00-08:00"
       }
     ],
     "dailyMinimumUses": [
@@ -2942,5 +3060,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-15T17:12:58.064764-08:00"
+  "updatedAt": "2026-12-15T17:14:08.892295-08:00"
 }
