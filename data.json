@@ -258,6 +258,265 @@
           "ru": "Банан уже включён в завтрак"
         }
       ]
+    },
+    {
+      "date": "2026-12-21",
+      "dinner": {
+        "zh": "大白菜黑豆炖紫薯",
+        "en": "Napa cabbage, black bean and purple sweet potato stew",
+        "ru": "Рагу из пекинской капусты, чёрной фасоли и фиолетового батата"
+      },
+      "baby": [
+        {
+          "zh": "土豆鲜虾饼、香蕉",
+          "en": "Potato and shrimp cakes with banana",
+          "ru": "Картофельные оладьи с креветками и банан"
+        },
+        {
+          "zh": "猪肉大白菜软面",
+          "en": "Soft noodles with pork and napa cabbage",
+          "ru": "Мягкая лапша со свининой и пекинской капустой"
+        },
+        {
+          "zh": "猪肉大白菜碎、紫薯泥",
+          "en": "Minced pork and napa cabbage with purple sweet potato mash",
+          "ru": "Свиной фарш и пекинская капуста с пюре из фиолетового батата"
+        }
+      ],
+      "fruit": [
+        {
+          "zh": "橘子",
+          "en": "Mandarins",
+          "ru": "Мандарины"
+        },
+        {
+          "zh": "早餐已含香蕉",
+          "en": "Banana included at breakfast",
+          "ru": "Банан уже включён в завтрак"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-22",
+      "dinner": {
+        "zh": "番茄豆腐小白菜炖土豆",
+        "en": "Tomato, tofu, bok choy and potato stew",
+        "ru": "Рагу из томатов, тофу, пак-чоя и картофеля"
+      },
+      "baby": [
+        {
+          "zh": "香蕉燕麦小饼、全脂牛奶",
+          "en": "Banana-oat pancakes with whole milk",
+          "ru": "Банановые овсяные оладьи и цельное молоко"
+        },
+        {
+          "zh": "豆腐胡萝卜软面",
+          "en": "Soft noodles with tofu and carrot",
+          "ru": "Мягкая лапша с тофу и морковью"
+        },
+        {
+          "zh": "豆腐番茄小白菜碎、土豆泥",
+          "en": "Tofu, tomato and bok choy with mashed potato",
+          "ru": "Тофу, томат и пак-чой с картофельным пюре"
+        }
+      ],
+      "fruit": [
+        {
+          "zh": "香蕉",
+          "en": "Banana",
+          "ru": "Банан"
+        },
+        {
+          "zh": "早餐已含香蕉",
+          "en": "Banana included at breakfast",
+          "ru": "Банан уже включён в завтрак"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-23",
+      "dinner": {
+        "zh": "西葫芦鹰嘴豆炖土豆",
+        "en": "Chickpea, zucchini and potato stew",
+        "ru": "Рагу из нута, кабачков и картофеля"
+      },
+      "baby": [
+        {
+          "zh": "玉米鲜虾饼、压扁蓝莓",
+          "en": "Corn and shrimp cakes with flattened blueberries",
+          "ru": "Кукурузные оладьи с креветками и раздавленная черника"
+        },
+        {
+          "zh": "火鸡肉西葫芦软面",
+          "en": "Soft noodles with turkey and zucchini",
+          "ru": "Мягкая лапша с индейкой и кабачком"
+        },
+        {
+          "zh": "火鸡肉西葫芦碎、土豆泥",
+          "en": "Minced turkey and zucchini with mashed potato",
+          "ru": "Фарш индейки и кабачок с картофельным пюре"
+        }
+      ],
+      "fruit": [
+        {
+          "zh": "苹果",
+          "en": "Apples",
+          "ru": "Яблоки"
+        },
+        {
+          "zh": "早餐已含压扁蓝莓",
+          "en": "Flattened blueberries included at breakfast",
+          "ru": "Раздавленная черника уже включена в завтрак"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-24",
+      "dinner": {
+        "zh": "番茄红扁豆胡萝卜全麦意面",
+        "en": "Whole-wheat pasta with tomato, red lentils and carrot",
+        "ru": "Цельнозерновая паста с томатом, чечевицей и морковью"
+      },
+      "baby": [
+        {
+          "zh": "法式吐司条、水果",
+          "en": "French toast fingers and fruit",
+          "ru": "Полоски французского тоста и фрукты"
+        },
+        {
+          "zh": "鸡腿肉胡萝卜软面",
+          "en": "Soft noodles with chicken and carrot",
+          "ru": "Мягкая лапша с курицей и морковью"
+        },
+        {
+          "zh": "鸡腿肉番茄胡萝卜碎、软面",
+          "en": "Chicken, tomato and carrot with soft noodles",
+          "ru": "Курица, томат и морковь с мягкой лапшой"
+        }
+      ],
+      "fruit": [
+        {
+          "zh": "熟软梨",
+          "en": "Ripe soft pears",
+          "ru": "Спелые мягкие груши"
+        },
+        {
+          "zh": "早餐水果用熟软梨",
+          "en": "Ripe soft pear served with breakfast",
+          "ru": "Спелая мягкая груша на завтрак"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-25",
+      "dinner": {
+        "zh": "西兰花白豆烩土豆",
+        "en": "Broccoli, white bean and potato stew",
+        "ru": "Рагу из брокколи, белой фасоли и картофеля"
+      },
+      "baby": [
+        {
+          "zh": "西葫芦鸡蛋饼、酸奶",
+          "en": "Zucchini and egg pancake with yogurt",
+          "ru": "Оладья из кабачка с яйцом и йогурт"
+        },
+        {
+          "zh": "豆腐西兰花软面",
+          "en": "Soft noodles with tofu and broccoli",
+          "ru": "Мягкая лапша с тофу и брокколи"
+        },
+        {
+          "zh": "宝宝蒸蛋、西兰花碎、土豆泥",
+          "en": "Steamed egg, chopped broccoli and mashed potato",
+          "ru": "Паровой омлет, брокколи и картофельное пюре"
+        }
+      ],
+      "fruit": [
+        {
+          "zh": "橘子",
+          "en": "Mandarins",
+          "ru": "Мандарины"
+        },
+        {
+          "zh": "香蕉点心",
+          "en": "Banana snack",
+          "ru": "Банан на перекус"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-26",
+      "dinner": {
+        "zh": "Mama’s food",
+        "en": "Mama’s food",
+        "ru": "Еда от бабушки"
+      },
+      "baby": [
+        {
+          "zh": "软煮小面条",
+          "en": "Soft-cooked small noodles",
+          "ru": "Мягкая мелкая лапша"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        }
+      ],
+      "fruit": [
+        {
+          "zh": "苹果",
+          "en": "Apples",
+          "ru": "Яблоки"
+        },
+        {
+          "zh": "香蕉点心",
+          "en": "Banana snack",
+          "ru": "Банан на перекус"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-27",
+      "dinner": {
+        "zh": "Mama’s food",
+        "en": "Mama’s food",
+        "ru": "Еда от бабушки"
+      },
+      "baby": [
+        {
+          "zh": "香蕉燕麦小饼、全脂牛奶（默认复做）",
+          "en": "Banana-oat pancakes with whole milk (default repeat)",
+          "ru": "Банановые овсяные оладьи и цельное молоко (повтор по умолчанию)"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        },
+        {
+          "zh": "Mama’s food",
+          "en": "Mama’s food",
+          "ru": "Еда от бабушки"
+        }
+      ],
+      "fruit": [
+        {
+          "zh": "香蕉",
+          "en": "Banana",
+          "ru": "Банан"
+        },
+        {
+          "zh": "早餐已含香蕉",
+          "en": "Banana included at breakfast",
+          "ru": "Банан уже включён в завтрак"
+        }
+      ]
     }
   ],
   "inventory": [
@@ -1031,14 +1290,34 @@
     {
       "store": "Costco",
       "name": {
+        "zh": "有机黄土豆",
+        "en": "Organic yellow potato",
+        "ru": "Органический жёлтый картофель"
+      },
+      "quantity": {
+        "zh": "按有机合格规格 · 最多 2410 g",
+        "en": "按有机合格规格 · 最多 2410 g",
+        "ru": "按有机合格规格 · 最多 2410 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "potato",
+      "status": "buy"
+    },
+    {
+      "store": "Costco",
+      "name": {
         "zh": "有机鸡蛋",
         "en": "Organic eggs",
         "ru": "Органические яйца"
       },
       "quantity": {
-        "zh": "24 枚/盒 · 按实盘补差；零库存时 24 枚及 4 枚的小包装",
-        "en": "24 eggs/盒 · 按实盘补差；零库存时 24 eggs及 4 eggs的小包装",
-        "ru": "24 шт./盒 · 按实盘补差；零库存时 24 шт.及 4 шт.的小包装"
+        "zh": "24 枚/盒及小包装 · 最多 28 枚",
+        "en": "24 eggs/盒及小包装 · 最多 28 eggs",
+        "ru": "24 шт./盒及小包装 · 最多 28 шт."
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1051,21 +1330,41 @@
     {
       "store": "Costco",
       "name": {
-        "zh": "有机去骨鸡腿肉",
-        "en": "Organic boneless chicken thighs",
-        "ru": "Органическое филе куриного бедра"
+        "zh": "有机紫薯或红薯",
+        "en": "Organic purple or garnet sweet potatoes",
+        "ru": "Органический фиолетовый или гранатовый батат"
       },
       "quantity": {
-        "zh": "按可用重量补差 · 宝宝 120 g；成人可选另用 280 g",
-        "en": "按可用重量补差 · 宝宝 120 g；成人可选另用 280 g",
-        "ru": "按可用重量补差 · 宝宝 120 g；成人可选另用 280 g"
+        "zh": "按有机合格规格 · 最多 850 g",
+        "en": "按有机合格规格 · 最多 850 g",
+        "ru": "按有机合格规格 · 最多 850 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
         "en": "Check stock and buy only the shortfall",
         "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "chicken",
+      "id": "sweetpotato",
+      "status": "buy"
+    },
+    {
+      "store": "Costco",
+      "name": {
+        "zh": "有机老豆腐",
+        "en": "Organic extra-firm tofu",
+        "ru": "Органический твёрдый тофу"
+      },
+      "quantity": {
+        "zh": "按有机合格规格 · 最多 680 g",
+        "en": "按有机合格规格 · 最多 680 g",
+        "ru": "按有机合格规格 · 最多 680 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "tofu",
       "status": "buy"
     },
     {
@@ -1076,9 +1375,9 @@
         "ru": "Органический фарш индейки"
       },
       "quantity": {
-        "zh": "按可用重量补差 · 宝宝 60 g；成人可选另用 280 g",
-        "en": "按可用重量补差 · 宝宝 60 g；成人可选另用 280 g",
-        "ru": "按可用重量补差 · 宝宝 60 g；成人可选另用 280 g"
+        "zh": "按有机合格规格 · 最多 60 g",
+        "en": "按有机合格规格 · 最多 60 g",
+        "ru": "按有机合格规格 · 最多 60 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1091,134 +1390,34 @@
     {
       "store": "Costco",
       "name": {
-        "zh": "有机四季豆",
-        "en": "Organic green beans",
-        "ru": "Органическая стручковая фасоль"
+        "zh": "有机去骨鸡腿肉",
+        "en": "Organic boneless chicken thighs",
+        "ru": "Органическое филе куриного бедра"
       },
       "quantity": {
-        "zh": "Costco 包装或较小合格包装 · 按 385 g 差额",
-        "en": "Costco pack装或较小合格包装 · 按 385 g 差额",
-        "ru": "Costco уп.装或较小合格包装 · 按 385 g 差额"
+        "zh": "按有机合格规格 · 最多 60 g",
+        "en": "按有机合格规格 · 最多 60 g",
+        "ru": "按有机合格规格 · 最多 60 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
         "en": "Check stock and buy only the shortfall",
         "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "green-beans",
+      "id": "chicken",
       "status": "buy"
     },
     {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机原味宝宝酸奶",
-        "en": "Organic plain baby yogurt",
-        "ru": "Органический детский йогурт без добавок"
-      },
-      "quantity": {
-        "zh": "4 oz × 6 杯 × 2 盒",
-        "en": "4 oz × 6 杯 × 2 boxes",
-        "ru": "4 oz × 6 杯 × 2 уп."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "yogurt",
-      "status": "received"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机黄土豆",
-        "en": "Organic yellow potato",
-        "ru": "Органический жёлтый картофель"
-      },
-      "quantity": {
-        "zh": "剩余菜单 1,370 g",
-        "en": "剩余菜单 1,370 g",
-        "ru": "剩余菜单 1,370 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "potato",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机紫薯或红薯",
-        "en": "Organic purple or garnet sweet potatoes",
-        "ru": "Органический фиолетовый или гранатовый батат"
-      },
-      "quantity": {
-        "zh": "共需 1,500 g，差 307 g",
-        "en": "共需 1,500 g, 差 307 g",
-        "ru": "共需 1,500 g, 差 307 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "sweetpotato",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机老豆腐",
-        "en": "Organic extra-firm tofu",
-        "ru": "Органический твёрдый тофу"
-      },
-      "quantity": {
-        "zh": "计划 520 g；实有 500 g",
-        "en": "计划 520 g；实有 500 g",
-        "ru": "计划 520 g；实有 500 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "tofu",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机菠菜",
-        "en": "Organic spinach",
-        "ru": "Органический шпинат"
-      },
-      "quantity": {
-        "zh": "已收 1 把",
-        "en": "已收 1 bunch",
-        "ru": "已收 1 связка"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "spinach",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
+      "store": "Costco",
       "name": {
         "zh": "有机西兰花",
         "en": "Organic broccoli florets",
         "ru": "Органические соцветия брокколи"
       },
       "quantity": {
-        "zh": "净可用 410 g",
-        "en": "净可用 410 g",
-        "ru": "净可用 410 g"
+        "zh": "按有机合格规格 · 最多 350 g",
+        "en": "按有机合格规格 · 最多 350 g",
+        "ru": "按有机合格规格 · 最多 350 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1231,114 +1430,14 @@
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机西葫芦",
-        "en": "Organic zucchini",
-        "ru": "Органические кабачки"
-      },
-      "quantity": {
-        "zh": "散装 3 根",
-        "en": "散装 3 pcs",
-        "ru": "散装 3 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "zucchini",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机小白菜",
-        "en": "Organic baby bok choy",
-        "ru": "Органический пак-чой"
-      },
-      "quantity": {
-        "zh": "净可用 325 g",
-        "en": "净可用 325 g",
-        "ru": "净可用 325 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "bokchoy",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机番茄",
-        "en": "Organic tomatoes",
-        "ru": "Органические томаты"
-      },
-      "quantity": {
-        "zh": "净可用 1,210 g",
-        "en": "净可用 1,210 g",
-        "ru": "净可用 1,210 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "tomato",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机香菇",
-        "en": "Organic shiitake mushrooms",
-        "ru": "Органические грибы шиитаке"
-      },
-      "quantity": {
-        "zh": "净可用 150 g",
-        "en": "净可用 150 g",
-        "ru": "净可用 150 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "shiitake",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机彩虹胡萝卜",
-        "en": "Organic rainbow carrots",
-        "ru": "Органическая разноцветная морковь"
-      },
-      "quantity": {
-        "zh": "净可用 350 g",
-        "en": "净可用 350 g",
-        "ru": "净可用 350 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "carrot",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
         "zh": "有机香蕉",
         "en": "Organic bananas",
         "ru": "Органические бананы"
       },
       "quantity": {
-        "zh": "周五至周日可食部共 430 g",
-        "en": "周五至周日可食部共 430 g",
-        "ru": "周五至周日可食部共 430 g"
+        "zh": "最多 820 g",
+        "en": "最多 820 g",
+        "ru": "最多 820 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1351,61 +1450,161 @@
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机葡萄",
-        "en": "Organic grapes",
-        "ru": "Органический виноград"
+        "zh": "有机猪绞肉",
+        "en": "Organic ground pork",
+        "ru": "Органический свиной фарш"
       },
       "quantity": {
-        "zh": "周五 300 g",
-        "en": "周五 300 g",
-        "ru": "周五 300 g"
+        "zh": "最多 60 g",
+        "en": "最多 60 g",
+        "ru": "最多 60 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "pork",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机大白菜",
+        "en": "Organic napa cabbage",
+        "ru": "Органическая пекинская капуста"
+      },
+      "quantity": {
+        "zh": "最多 410 g",
+        "en": "最多 410 g",
+        "ru": "最多 410 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "cabbage",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机橘子",
+        "en": "Organic mandarins",
+        "ru": "Органические мандарины"
+      },
+      "quantity": {
+        "zh": "最多 600 g",
+        "en": "最多 600 g",
+        "ru": "最多 600 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "mandarins",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机黑豆",
+        "en": "Organic black beans",
+        "ru": "Органическая чёрная фасоль"
+      },
+      "quantity": {
+        "zh": "最多 500 g",
+        "en": "最多 500 g",
+        "ru": "最多 500 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "black-beans",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机彩虹胡萝卜",
+        "en": "Organic rainbow carrots",
+        "ru": "Органическая разноцветная морковь"
+      },
+      "quantity": {
+        "zh": "最多 270 g",
+        "en": "最多 270 g",
+        "ru": "最多 270 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "carrot",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机番茄",
+        "en": "Organic tomatoes",
+        "ru": "Органические томаты"
+      },
+      "quantity": {
+        "zh": "最多 1000 g",
+        "en": "最多 1000 g",
+        "ru": "最多 1000 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "tomato",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机小白菜",
+        "en": "Organic baby bok choy",
+        "ru": "Органический пак-чой"
+      },
+      "quantity": {
+        "zh": "最多 385 g",
+        "en": "最多 385 g",
+        "ru": "最多 385 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "bokchoy",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机甜玉米粒",
+        "en": "Organic sweet corn kernels",
+        "ru": "Органические зёрна сладкой кукурузы"
+      },
+      "quantity": {
+        "zh": "35 g",
+        "en": "35 g",
+        "ru": "35 g"
       },
       "note": {
         "zh": "",
         "en": "",
         "ru": ""
       },
-      "id": "grapes",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机苹果",
-        "en": "Organic apples",
-        "ru": "Органические яблоки"
-      },
-      "quantity": {
-        "zh": "净可用 600 g",
-        "en": "净可用 600 g",
-        "ru": "净可用 600 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "apple",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机梨",
-        "en": "Organic pears",
-        "ru": "Органические груши"
-      },
-      "quantity": {
-        "zh": "净可用 340 g",
-        "en": "净可用 340 g",
-        "ru": "净可用 340 g"
-      },
-      "note": {
-        "zh": "先盘点，缺多少补多少",
-        "en": "Check stock and buy only the shortfall",
-        "ru": "Проверьте запасы и купите недостающее"
-      },
-      "id": "pear",
+      "id": "sweet-corn",
       "status": "buy"
     },
     {
@@ -1431,81 +1630,81 @@
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机甜玉米粒",
-        "en": "Organic sweet corn kernels",
-        "ru": "Органические зёрна сладкой кукурузы"
+        "zh": "有机西葫芦",
+        "en": "Organic zucchini",
+        "ru": "Органические кабачки"
       },
       "quantity": {
-        "zh": "215 g",
-        "en": "215 g",
-        "ru": "215 g"
+        "zh": "450 g",
+        "en": "450 g",
+        "ru": "450 g"
       },
       "note": {
         "zh": "",
         "en": "",
         "ru": ""
       },
-      "id": "sweet-corn",
+      "id": "zucchini",
       "status": "buy"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "去壳去虾线虾仁",
-        "en": "Peeled and deveined shrimp",
-        "ru": "Очищенные креветки без жилки"
+        "zh": "有机苹果",
+        "en": "Organic apples",
+        "ru": "Органические яблоки"
       },
       "quantity": {
-        "zh": "家中净可用 50 g",
-        "en": "家中净可用 50 g",
-        "ru": "家中净可用 50 g"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "shrimp",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机全脂牛奶与早餐主食",
-        "en": "Organic whole milk and breakfast staples",
-        "ru": "Органическое цельное молоко и продукты для завтрака"
-      },
-      "quantity": {
-        "zh": "牛奶 120 mL；燕麦 40 g；宝宝面 150 g；面包 30 g；面粉 10 g；油 122 g",
-        "en": "牛奶 120 mL；燕麦 40 g；宝宝面 150 g；面包 30 g；面粉 10 g；油 122 g",
-        "ru": "牛奶 120 mL；燕麦 40 g；宝宝面 150 g；面包 30 g；面粉 10 g；油 122 g"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "breakfast-staples",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机手抓饼与姜葱蒜",
-        "en": "Organic scallion pancakes, ginger, scallions and garlic",
-        "ru": "Органические лепёшки, имбирь, зелёный лук и чеснок"
-      },
-      "quantity": {
-        "zh": "手抓饼 5 张、姜 30 g、葱 40 g、蒜 8 g",
-        "en": "手抓饼 5 张、姜 30 g、葱 40 g、蒜 8 g",
-        "ru": "手抓饼 5 张、姜 30 g、葱 40 g、蒜 8 g"
+        "zh": "最多 600 g",
+        "en": "最多 600 g",
+        "ru": "最多 600 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
         "en": "Check stock and buy only the shortfall",
         "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "pancake-and-aromatics",
+      "id": "apple",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机鹰嘴豆",
+        "en": "Organic chickpeas",
+        "ru": "Органический нут"
+      },
+      "quantity": {
+        "zh": "最多 500 g",
+        "en": "最多 500 g",
+        "ru": "最多 500 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "chickpeas",
+      "status": "buy"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机梨",
+        "en": "Organic pears",
+        "ru": "Органические груши"
+      },
+      "quantity": {
+        "zh": "最多 340 g",
+        "en": "最多 340 g",
+        "ru": "最多 340 g"
+      },
+      "note": {
+        "zh": "先盘点，缺多少补多少",
+        "en": "Check stock and buy only the shortfall",
+        "ru": "Проверьте запасы и купите недостающее"
+      },
+      "id": "pear",
       "status": "buy"
     },
     {
@@ -1516,9 +1715,9 @@
         "ru": "Органическая красная чечевица"
       },
       "quantity": {
-        "zh": "490 g",
-        "en": "490 g",
-        "ru": "490 g"
+        "zh": "280 g",
+        "en": "280 g",
+        "ru": "280 g"
       },
       "note": {
         "zh": "",
@@ -1536,36 +1735,16 @@
         "ru": "Органическая цельнозерновая паста"
       },
       "quantity": {
-        "zh": "今晚 320 g；现有意面 500 g",
-        "en": "今晚 320 g；现有意面 500 g",
-        "ru": "今晚 320 g；现有意面 500 g"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "whole-wheat-pasta",
-      "status": "buy"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机荞麦粒",
-        "en": "Organic buckwheat groats",
-        "ru": "Органическая гречка"
-      },
-      "quantity": {
-        "zh": "干重 280 g",
-        "en": "干重 280 g",
-        "ru": "干重 280 g"
+        "zh": "最多 320 g",
+        "en": "最多 320 g",
+        "ru": "最多 320 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
         "en": "Check stock and buy only the shortfall",
         "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "buckwheat",
+      "id": "whole-wheat-pasta",
       "status": "buy"
     },
     {
@@ -1576,9 +1755,9 @@
         "ru": "Органическая белая фасоль"
       },
       "quantity": {
-        "zh": "沥干 500 g",
-        "en": "沥干 500 g",
-        "ru": "沥干 500 g"
+        "zh": "最多 420 g",
+        "en": "最多 420 g",
+        "ru": "最多 420 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
@@ -1591,41 +1770,41 @@
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机鹰嘴豆",
-        "en": "Organic chickpeas",
-        "ru": "Органический нут"
+        "zh": "有机全脂牛奶与早餐主食",
+        "en": "Organic whole milk and breakfast staples",
+        "ru": "Органическое цельное молоко и продукты для завтрака"
       },
       "quantity": {
-        "zh": "沥干 500 g",
-        "en": "沥干 500 g",
-        "ru": "沥干 500 g"
+        "zh": "全脂牛奶 120 mL、燕麦 40 g、宝宝面 175 g、原味面包 30 g、面粉 10 g、油 87 g",
+        "en": "全脂牛奶 120 mL、燕麦 40 g、宝宝面 175 g、原味面包 30 g、面粉 10 g、油 87 g",
+        "ru": "全脂牛奶 120 mL、燕麦 40 g、宝宝面 175 g、原味面包 30 g、面粉 10 g、油 87 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
         "en": "Check stock and buy only the shortfall",
         "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "chickpeas",
+      "id": "breakfast-staples",
       "status": "buy"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机黑豆",
-        "en": "Organic black beans",
-        "ru": "Органическая чёрная фасоль"
+        "zh": "有机手抓饼与姜葱蒜",
+        "en": "Organic scallion pancakes, ginger, scallions and garlic",
+        "ru": "Органические лепёшки, имбирь, зелёный лук и чеснок"
       },
       "quantity": {
-        "zh": "沥干 420 g",
-        "en": "沥干 420 g",
-        "ru": "沥干 420 g"
+        "zh": "手抓饼 7 张、姜 15 g、葱 20 g",
+        "en": "手抓饼 7 张、姜 15 g、葱 20 g",
+        "ru": "手抓饼 7 张、姜 15 g、葱 20 g"
       },
       "note": {
         "zh": "先盘点，缺多少补多少",
         "en": "Check stock and buy only the shortfall",
         "ru": "Проверьте запасы и купите недостающее"
       },
-      "id": "black-beans",
+      "id": "pancake-and-aromatics",
       "status": "buy"
     }
   ],
@@ -2891,6 +3070,301 @@
         "type": "meal",
         "at": "2026-12-20T23:59:00-08:00",
         "uses": {}
+      },
+      {
+        "id": "2026-12-21-breakfast",
+        "type": "meal",
+        "at": "2026-12-21T10:00:00-08:00",
+        "uses": {
+          "potato": 60,
+          "oil": 2,
+          "pancake": 1,
+          "eggs": 1,
+          "banana": 40
+        }
+      },
+      {
+        "id": "2026-12-21-lunch",
+        "type": "meal",
+        "at": "2026-12-21T13:00:00-08:00",
+        "uses": {
+          "pork": 30,
+          "cabbage": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-21-snack",
+        "type": "meal",
+        "at": "2026-12-21T16:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-21-dinner",
+        "type": "meal",
+        "at": "2026-12-21T21:00:00-08:00",
+        "uses": {
+          "cabbage": 385,
+          "sweetpotato": 850,
+          "pork": 30,
+          "ginger": 15,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-22-breakfast",
+        "type": "meal",
+        "at": "2026-12-22T10:00:00-08:00",
+        "uses": {
+          "oats": 20,
+          "oil": 2,
+          "pancake": 1,
+          "eggs": 1,
+          "banana": 50
+        }
+      },
+      {
+        "id": "2026-12-22-lunch",
+        "type": "meal",
+        "at": "2026-12-22T13:00:00-08:00",
+        "uses": {
+          "tofu": 40,
+          "carrot": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-22-snack",
+        "type": "meal",
+        "at": "2026-12-22T16:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-22-fruit",
+        "type": "meal",
+        "at": "2026-12-22T19:00:00-08:00",
+        "uses": {
+          "banana": 300
+        }
+      },
+      {
+        "id": "2026-12-22-dinner",
+        "type": "meal",
+        "at": "2026-12-22T21:00:00-08:00",
+        "uses": {
+          "tofu": 600,
+          "tomato": 500,
+          "bokchoy": 385,
+          "potato": 850,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-23-breakfast",
+        "type": "meal",
+        "at": "2026-12-23T10:00:00-08:00",
+        "uses": {
+          "sweet-corn": 35,
+          "oil": 2,
+          "pancake": 1,
+          "eggs": 1,
+          "blueberry": 35
+        }
+      },
+      {
+        "id": "2026-12-23-lunch",
+        "type": "meal",
+        "at": "2026-12-23T13:00:00-08:00",
+        "uses": {
+          "turkey": 30,
+          "zucchini": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-23-snack",
+        "type": "meal",
+        "at": "2026-12-23T16:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-23-fruit",
+        "type": "meal",
+        "at": "2026-12-23T19:00:00-08:00",
+        "uses": {
+          "apple": 300
+        }
+      },
+      {
+        "id": "2026-12-23-dinner",
+        "type": "meal",
+        "at": "2026-12-23T21:00:00-08:00",
+        "uses": {
+          "zucchini": 385,
+          "potato": 850,
+          "turkey": 30,
+          "scallion": 20,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-24-breakfast",
+        "type": "meal",
+        "at": "2026-12-24T10:00:00-08:00",
+        "uses": {
+          "eggs": 2,
+          "oil": 2,
+          "pancake": 1,
+          "pear": 40
+        }
+      },
+      {
+        "id": "2026-12-24-lunch",
+        "type": "meal",
+        "at": "2026-12-24T13:00:00-08:00",
+        "uses": {
+          "chicken": 30,
+          "carrot": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-24-snack",
+        "type": "meal",
+        "at": "2026-12-24T16:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-24-fruit",
+        "type": "meal",
+        "at": "2026-12-24T19:00:00-08:00",
+        "uses": {
+          "pear": 300
+        }
+      },
+      {
+        "id": "2026-12-24-dinner",
+        "type": "meal",
+        "at": "2026-12-24T21:00:00-08:00",
+        "uses": {
+          "red-lentils": 280,
+          "pantry-pasta": 320,
+          "tomato": 500,
+          "carrot": 220,
+          "chicken": 30,
+          "noodles": 25,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-25-breakfast",
+        "type": "meal",
+        "at": "2026-12-25T10:00:00-08:00",
+        "uses": {
+          "zucchini": 40,
+          "eggs": 2,
+          "oil": 2,
+          "yogurt": 1,
+          "pancake": 1
+        }
+      },
+      {
+        "id": "2026-12-25-lunch",
+        "type": "meal",
+        "at": "2026-12-25T13:00:00-08:00",
+        "uses": {
+          "tofu": 40,
+          "broccoli": 25,
+          "noodles": 25
+        }
+      },
+      {
+        "id": "2026-12-25-snack",
+        "type": "meal",
+        "at": "2026-12-25T16:00:00-08:00",
+        "uses": {
+          "banana": 40
+        }
+      },
+      {
+        "id": "2026-12-25-dinner",
+        "type": "meal",
+        "at": "2026-12-25T21:00:00-08:00",
+        "uses": {
+          "broccoli": 325,
+          "potato": 650,
+          "eggs": 1,
+          "oil": 15
+        }
+      },
+      {
+        "id": "2026-12-26-breakfast",
+        "type": "meal",
+        "at": "2026-12-26T10:00:00-08:00",
+        "uses": {
+          "noodles": 25,
+          "pancake": 1,
+          "eggs": 1
+        }
+      },
+      {
+        "id": "2026-12-26-snack",
+        "type": "meal",
+        "at": "2026-12-26T16:00:00-08:00",
+        "uses": {
+          "yogurt": 1,
+          "banana": 40
+        }
+      },
+      {
+        "id": "2026-12-26-fruit",
+        "type": "meal",
+        "at": "2026-12-26T19:00:00-08:00",
+        "uses": {
+          "apple": 300
+        }
+      },
+      {
+        "id": "2026-12-27-breakfast",
+        "type": "meal",
+        "at": "2026-12-27T10:00:00-08:00",
+        "uses": {
+          "oats": 20,
+          "oil": 2,
+          "pancake": 1,
+          "eggs": 1,
+          "banana": 50
+        }
+      },
+      {
+        "id": "2026-12-27-snack",
+        "type": "meal",
+        "at": "2026-12-27T16:00:00-08:00",
+        "uses": {
+          "yogurt": 1
+        }
+      },
+      {
+        "id": "2026-12-27-fruit",
+        "type": "meal",
+        "at": "2026-12-27T19:00:00-08:00",
+        "uses": {
+          "banana": 300
+        }
+      },
+      {
+        "id": "2026-12-27-routines",
+        "type": "meal",
+        "at": "2026-12-27T23:59:00-08:00",
+        "uses": {}
       }
     ],
     "adjustments": [
@@ -3060,5 +3534,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-20T00:00:18.096964-08:00"
+  "updatedAt": "2026-12-20T08:06:09.320179-08:00"
 }
