@@ -476,13 +476,13 @@
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机黄洋葱",
-        "en": "Organic yellow onion",
-        "ru": "Органический жёлтый лук"
+        "zh": "有机大白菜",
+        "en": "Organic napa cabbage",
+        "ru": "Органическая пекинская капуста"
       },
       "quantity": {
-        "zh": "1 个",
-        "en": "1",
+        "zh": "1 棵",
+        "en": "1 heads",
         "ru": "1 шт."
       },
       "note": {
@@ -490,68 +490,8 @@
         "en": "",
         "ru": ""
       },
-      "id": "yellow-onion",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机红皮土豆",
-        "en": "Organic red potatoes",
-        "ru": "Органический красный картофель"
-      },
-      "quantity": {
-        "zh": "3 lb",
-        "en": "3 lb",
-        "ru": "3 lb"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "potato",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机胡萝卜",
-        "en": "Organic carrots",
-        "ru": "Органическая морковь"
-      },
-      "quantity": {
-        "zh": "16 oz",
-        "en": "16 oz",
-        "ru": "16 oz"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "carrot",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机白蘑菇片",
-        "en": "Organic sliced white mushrooms",
-        "ru": "Органические нарезанные шампиньоны"
-      },
-      "quantity": {
-        "zh": "8 oz",
-        "en": "8 oz",
-        "ru": "8 oz"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "white-mushroom",
-      "status": "cart"
+      "id": "cabbage",
+      "status": "ordered"
     },
     {
       "store": "Whole Foods",
@@ -571,94 +511,34 @@
         "ru": ""
       },
       "id": "bell-pepper",
-      "status": "cart"
+      "status": "ordered"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机甜玉米粒",
-        "en": "Organic sweet corn kernels",
-        "ru": "Органические зёрна сладкой кукурузы"
+        "zh": "有机黄洋葱",
+        "en": "Organic yellow onion",
+        "ru": "Органический жёлтый лук"
       },
       "quantity": {
-        "zh": "16 oz",
-        "en": "16 oz",
-        "ru": "16 oz"
+        "zh": "2 个",
+        "en": "2 pcs",
+        "ru": "2 шт."
       },
       "note": {
         "zh": "",
         "en": "",
         "ru": ""
       },
-      "id": "sweet-corn",
-      "status": "cart"
+      "id": "yellow-onion",
+      "status": "ordered"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机香菜",
-        "en": "Organic cilantro",
-        "ru": "Органическая кинза"
-      },
-      "quantity": {
-        "zh": "1 把",
-        "en": "1 bunch",
-        "ru": "1 связка"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "cilantro",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机姜",
-        "en": "Organic ginger",
-        "ru": "Имбирь"
-      },
-      "quantity": {
-        "zh": "0.25 lb",
-        "en": "0.25 lb",
-        "ru": "0.25 lb"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "ginger",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机葱",
-        "en": "Organic scallions",
-        "ru": "Зелёный лук"
-      },
-      "quantity": {
-        "zh": "1 把",
-        "en": "1 bunch",
-        "ru": "1 связка"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "scallion",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机蒜",
-        "en": "Organic garlic",
-        "ru": "Чеснок"
+        "zh": "相扑柑",
+        "en": "Sumo Citrus",
+        "ru": "Цитрус сумо"
       },
       "quantity": {
         "zh": "1 个",
@@ -670,268 +550,8 @@
         "en": "",
         "ru": ""
       },
-      "id": "garlic",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机硬豆腐",
-        "en": "Organic firm tofu",
-        "ru": "Органический твёрдый тофу"
-      },
-      "quantity": {
-        "zh": "14 oz × 2",
-        "en": "14 oz × 2",
-        "ru": "14 oz × 2"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "tofu",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机嫩菠菜",
-        "en": "Organic baby spinach",
-        "ru": "Органический шпинат"
-      },
-      "quantity": {
-        "zh": "16 oz",
-        "en": "16 oz",
-        "ru": "16 oz"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "spinach",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机西兰花",
-        "en": "Organic broccoli",
-        "ru": "Органическая брокколи"
-      },
-      "quantity": {
-        "zh": "1 棵",
-        "en": "1 heads",
-        "ru": "1 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "broccoli",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机紫薯",
-        "en": "Organic purple sweet potatoes",
-        "ru": "Органический фиолетовый батат"
-      },
-      "quantity": {
-        "zh": "2 个",
-        "en": "2 pcs",
-        "ru": "2 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "sweetpotato",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机鸡蛋",
-        "en": "Organic eggs",
-        "ru": "Органические яйца"
-      },
-      "quantity": {
-        "zh": "18 枚 + 12 枚",
-        "en": "18 eggs + 12 eggs",
-        "ru": "18 шт. + 12 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "eggs",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机原味宝宝酸奶",
-        "en": "Organic plain baby yogurt",
-        "ru": "Органический детский йогурт без добавок"
-      },
-      "quantity": {
-        "zh": "6 × 4 oz × 2",
-        "en": "6 × 4 oz × 2",
-        "ru": "6 × 4 oz × 2"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "yogurt",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机梨",
-        "en": "Organic pears",
-        "ru": "Органические груши"
-      },
-      "quantity": {
-        "zh": "3 个",
-        "en": "3 pcs",
-        "ru": "3 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "pear",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机香蕉",
-        "en": "Organic bananas",
-        "ru": "Органические бананы"
-      },
-      "quantity": {
-        "zh": "6 根",
-        "en": "6 pcs",
-        "ru": "6 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "banana",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机混合瓜",
-        "en": "Organic squash mix",
-        "ru": "Органическая смесь кабачков"
-      },
-      "quantity": {
-        "zh": "32 oz",
-        "en": "32 oz",
-        "ru": "32 oz"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "zucchini",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机苹果",
-        "en": "Organic apples",
-        "ru": "Органические яблоки"
-      },
-      "quantity": {
-        "zh": "4 个",
-        "en": "4 pcs",
-        "ru": "4 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "apple",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机柠檬汁",
-        "en": "Organic lemons",
-        "ru": "Лимоны"
-      },
-      "quantity": {
-        "zh": "2 个",
-        "en": "2 pcs",
-        "ru": "2 шт."
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "lemon",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机冷冻野生蓝莓",
-        "en": "Organic frozen wild blueberries",
-        "ru": "Органическая замороженная дикая черника"
-      },
-      "quantity": {
-        "zh": "10 oz",
-        "en": "10 oz",
-        "ru": "10 oz"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "blueberry",
-      "status": "cart"
-    },
-    {
-      "store": "Whole Foods",
-      "name": {
-        "zh": "有机红扁豆",
-        "en": "Organic red lentils",
-        "ru": "Органическая красная чечевица"
-      },
-      "quantity": {
-        "zh": "16 oz × 2",
-        "en": "16 oz × 2",
-        "ru": "16 oz × 2"
-      },
-      "note": {
-        "zh": "",
-        "en": "",
-        "ru": ""
-      },
-      "id": "red-lentils",
-      "status": "cart"
+      "id": "sumo",
+      "status": "ordered"
     },
     {
       "store": "Whole Foods",
@@ -951,7 +571,47 @@
         "ru": ""
       },
       "id": "tomato",
-      "status": "cart"
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机紫薯",
+        "en": "Organic purple sweet potatoes",
+        "ru": "Органический фиолетовый батат"
+      },
+      "quantity": {
+        "zh": "2 个",
+        "en": "2 pcs",
+        "ru": "2 шт."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "sweetpotato",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "葡萄",
+        "en": "Grapes",
+        "ru": "Виноград"
+      },
+      "quantity": {
+        "zh": "1 袋",
+        "en": "1 bag",
+        "ru": "1 пак."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "grapes",
+      "status": "ordered"
     },
     {
       "store": "Whole Foods",
@@ -971,34 +631,114 @@
         "ru": ""
       },
       "id": "bokchoy",
-      "status": "cart"
+      "status": "ordered"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机香菇",
-        "en": "Organic shiitake mushrooms",
-        "ru": "Органические грибы шиитаке"
+        "zh": "有机红芝麻菜",
+        "en": "Organic wild red arugula",
+        "ru": "Органическая руккола"
       },
       "quantity": {
-        "zh": "0.50 lb",
-        "en": "0.50 lb",
-        "ru": "0.50 lb"
+        "zh": "4 oz",
+        "en": "4 oz",
+        "ru": "4 oz"
       },
       "note": {
         "zh": "",
         "en": "",
         "ru": ""
       },
-      "id": "shiitake",
-      "status": "cart"
+      "id": "arugula",
+      "status": "ordered"
     },
     {
       "store": "Whole Foods",
       "name": {
-        "zh": "有机大白菜",
-        "en": "Organic napa cabbage",
-        "ru": "Органическая пекинская капуста"
+        "zh": "有机红皮土豆",
+        "en": "Organic red potatoes",
+        "ru": "Органический красный картофель"
+      },
+      "quantity": {
+        "zh": "3 lb",
+        "en": "3 lb",
+        "ru": "3 lb"
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "potato",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机原味宝宝酸奶",
+        "en": "Organic plain baby yogurt",
+        "ru": "Органический детский йогурт без добавок"
+      },
+      "quantity": {
+        "zh": "6 × 4 oz × 2",
+        "en": "6 × 4 oz × 2",
+        "ru": "6 × 4 oz × 2"
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "yogurt",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机原味鹰嘴豆泥",
+        "en": "Organic hummus",
+        "ru": "Органический хумус"
+      },
+      "quantity": {
+        "zh": "16 oz",
+        "en": "16 oz",
+        "ru": "16 oz"
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "hummus",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机硬豆腐",
+        "en": "Organic firm tofu",
+        "ru": "Органический твёрдый тофу"
+      },
+      "quantity": {
+        "zh": "14 oz",
+        "en": "14 oz",
+        "ru": "14 oz"
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "tofu",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机嫩西兰花",
+        "en": "Organic baby broccoli",
+        "ru": "Органическая молодая брокколи"
       },
       "quantity": {
         "zh": "1 棵",
@@ -1010,8 +750,88 @@
         "en": "",
         "ru": ""
       },
-      "id": "cabbage",
-      "status": "cart"
+      "id": "baby-broccoli",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "玉米",
+        "en": "Corn",
+        "ru": "Кукуруза"
+      },
+      "quantity": {
+        "zh": "4 根",
+        "en": "4 pcs",
+        "ru": "4 шт."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "corn-cobs",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机混合瓜",
+        "en": "Organic squash mix",
+        "ru": "Органическая смесь кабачков"
+      },
+      "quantity": {
+        "zh": "32 oz",
+        "en": "32 oz",
+        "ru": "32 oz"
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "zucchini",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "有机黑莓",
+        "en": "Organic blackberries",
+        "ru": "Органическая ежевика"
+      },
+      "quantity": {
+        "zh": "6 oz",
+        "en": "6 oz",
+        "ru": "6 oz"
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "blackberries",
+      "status": "ordered"
+    },
+    {
+      "store": "Whole Foods",
+      "name": {
+        "zh": "法棍",
+        "en": "French baguette",
+        "ru": "Французский багет"
+      },
+      "quantity": {
+        "zh": "1 根",
+        "en": "1",
+        "ru": "1 шт."
+      },
+      "note": {
+        "zh": "",
+        "en": "",
+        "ru": ""
+      },
+      "id": "baguette",
+      "status": "ordered"
     }
   ],
   "inventoryModel": {
@@ -3287,5 +3107,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-28T14:40:19.651233-08:00"
+  "updatedAt": "2026-12-28T15:00:02.386939-08:00"
 }
