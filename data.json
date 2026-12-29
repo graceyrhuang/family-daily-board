@@ -470,6 +470,21 @@
       "date": "2026-12-01",
       "expiry": "",
       "id": "whole-milk"
+    },
+    {
+      "name": {
+        "zh": "橘子",
+        "en": "Mandarins",
+        "ru": "Мандарины"
+      },
+      "quantity": {
+        "zh": "1 个",
+        "en": "1",
+        "ru": "1 шт."
+      },
+      "date": "2026-12-28",
+      "expiry": "",
+      "id": "mandarins"
     }
   ],
   "shopping": [
@@ -571,7 +586,7 @@
         "ru": ""
       },
       "id": "sumo",
-      "status": "ordered"
+      "status": "received"
     },
     {
       "store": "Whole Foods",
@@ -3127,5 +3142,5 @@
     ],
     "portionBasis": "Planning recipe amounts: raw edible grams; Sunday-Thursday dinner normally includes next-day office lunch, Friday excludes it; baby is separate. Egg use has a four-per-day household floor, increased by egg-heavy menu days. Chicken thigh and wing baselines are receipt-derived estimates for the 2026-11-19 Costco batch only; older frozen stock remains unweighed."
   },
-  "updatedAt": "2026-12-28T15:02:03.612653-08:00"
+  "updatedAt": "2026-12-28T18:45:40.762068-08:00"
 }
